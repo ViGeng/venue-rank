@@ -9,7 +9,9 @@ a { color: inherit; }
 [hidden] { display: none !important; }
 button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 .shell { max-width: 1040px; margin-inline: auto; padding-inline: 40px; }
-.site-header { display: flex; align-items: center; justify-content: space-between; padding-top: 32px; padding-bottom: 28px; }
+.site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-top: 32px; padding-bottom: 28px; }
+.header-actions { display: flex; align-items: center; gap: 16px; }
+.header-actions a { text-underline-offset: 4px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: -.8px; text-decoration: none; }
 .brand-light { color: var(--muted); font-weight: 400; }
 .brand-mark { display: grid; width: 42px; height: 35px; flex: none; place-items: center; color: var(--ink); }
