@@ -7,6 +7,8 @@ const sitemap = await readFile(new URL("sitemap.xml", root), "utf8")
 assert.match(html, /<title>Venue Rank[^<]*CCF/)
 assert.match(html, /<link rel="canonical" href="https:\/\/wgeng\.site\/venue-rank\/"/)
 assert.match(html, /<h1[^>]*>Computer science conference and journal rankings<\/h1>/)
+const header = html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/)?.[1] ?? ""
+assert.match(header, /<a\b[^>]*\shref="https:\/\/github\.com\/ViGeng\/venue-rank"[^>]*>GitHub\b/, "The header must link to the GitHub repository.")
 assert.match(html, /AAAI Conference on Artificial Intelligence/)
 assert.equal((html.match(/class="venue-cell"/g) ?? []).length, 24)
 const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1])

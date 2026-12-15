@@ -13,7 +13,10 @@ export function renderShell(brandMark: string): string {
   return `
   <header class="site-header shell">
     <a class="brand" href="./" aria-label="Venue Rank home"><span class="brand-mark" aria-hidden="true">${brandMark}</span><span>venue<span class="brand-light">rank</span></span></a>
-    <button class="text-button" id="about-button">Data & sources</button>
+    <div class="header-actions">
+      <button class="text-button" id="about-button">Data & sources</button>
+      <a class="text-button" href="https://github.com/ViGeng/venue-rank" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Venue Rank (opens in a new tab)">GitHub</a>
+    </div>
   </header>
   <main class="shell">
     <h1 class="sr-only">Computer science conference and journal rankings</h1>
