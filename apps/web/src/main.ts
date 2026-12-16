@@ -1,6 +1,7 @@
 import { getDefaultCatalog } from "venue-rank"
 import type { AssessmentResult, Venue, SearchOptions } from "venue-rank"
 import { assessmentLabel, renderShell } from "./shell"
+import { siteUrl, venuePath } from "./paths"
 import brandMark from "./brand-mark.svg?raw"
 import "./style.css"
 
@@ -80,10 +81,15 @@ function render(): void {
   for (const { venue } of matches.slice(0, visible)) {
     const row = element("tr")
     const identity = element("td", "venue-cell")
-    const button = element("button", "venue-button")
+    const button = element("a", "venue-button")
+    button.href = "./" + venuePath(venue.id)
     button.append(element("strong", "venue-acronym", venue.acronym || venue.name))
     if (venue.acronym) button.append(element("span", "venue-name", venue.name))
-    button.addEventListener("click", () => openVenue(venue.id))
+    button.addEventListener("click", event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      openVenue(venue.id)
+    })
     identity.append(button)
     row.append(identity)
     for (const result of catalog.getAssessments(venue.id)) {
@@ -130,11 +136,13 @@ function openVenue(id: string): void {
   const feedback = element("p", "copy-feedback")
   feedback.setAttribute("role", "status")
   copy.addEventListener("click", async () => {
-    const text = `${venue.acronym || venue.name} — ${venue.name}\n` + assessments.map(r => `${r.source.name} (${r.source.edition}): ${assessmentLabel(r)}\n${r.assessments[0]?.url ?? r.source.publisherUrl}`).join("\n") + `\nDataset: ${dataset.version}`
+    const text = `${venue.acronym || venue.name} — ${venue.name}\n` + assessments.map(r => `${r.source.name} (${r.source.edition}): ${assessmentLabel(r)}\n${r.assessments[0]?.url ?? r.source.publisherUrl}`).join("\n") + `\nDataset: ${dataset.version}\nPermanent link: ${siteUrl + venuePath(id)}`
     try { await navigator.clipboard.writeText(text); feedback.textContent = "The reference was copied." }
     catch { feedback.textContent = "Copying is unavailable here. You can select and copy the details above." }
   })
-  actions.append(copy)
+  const permanent = element("a", "source-link", "Permanent link")
+  permanent.href = "./" + venuePath(id)
+  actions.append(copy, permanent)
   if (venue.dblp) actions.append(externalLink("Open in DBLP", venue.dblp))
   content.append(actions, feedback, element("p", "dataset-line", `This reference uses dataset ${dataset.version}.`))
   syncUrl()
@@ -182,7 +190,7 @@ detailDialog.addEventListener("close", () => { selectedId = undefined; syncUrl()
 for (const dialog of [detailDialog, aboutDialog]) dialog.addEventListener("click", event => { if (event.target === dialog) { const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close() } })
 document.addEventListener("keydown", event => {
   if (event.key === "/" && !detailDialog.open && !aboutDialog.open && !["INPUT", "TEXTAREA", "SELECT"].includes((event.target as HTMLElement)?.tagName)) { event.preventDefault(); input.focus() }
-  if (event.key === "ArrowDown" && event.target === input) { event.preventDefault(); document.querySelector<HTMLButtonElement>(".venue-button")?.focus() }
+  if (event.key === "ArrowDown" && event.target === input) { event.preventDefault(); document.querySelector<HTMLAnchorElement>(".venue-button")?.focus() }
 })
 const params = new URLSearchParams(location.search)
 input.value = params.get("q") ?? ""

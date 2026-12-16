@@ -1,4 +1,4 @@
-export const siteUrl = "https://wgeng.site/venue-rank/"
+import { siteUrl } from "./paths.ts"
 const title = "Venue Rank | CCF and CORE / ICORE Conference & Journal Rankings"
 const description = "Search computer science conference and journal rankings by acronym or name. Compare CCF 2026 and ICORE2026 grades with source links and versioned metadata."
 
@@ -14,6 +14,7 @@ export function renderSeoHead(): string {
     <meta name="description" content="${description}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${siteUrl}" />
+    <link rel="alternate" type="application/json" title="Venue Rank venue index" href="./venues/index.json" />
     <link rel="sitemap" type="application/xml" href="${siteUrl}sitemap.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Venue Rank" />

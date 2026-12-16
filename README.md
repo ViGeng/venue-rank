@@ -23,11 +23,19 @@ npm install
 npm run dev
 ```
 
-The development command builds the core library and starts the Vite website. The production command builds static files into apps/web/dist.
+The development command builds the core library and starts the Vite website. The production command builds static files into apps/web/dist. After building, `npm run preview -w @venue-rank/web` serves the static data routes locally.
 
 ```sh
 npm run build
 ```
+
+## Read-only data for agents
+
+The site build generates a [data access guide](https://wgeng.site/venue-rank/agent-guide/), a [venue identity index](https://wgeng.site/venue-rank/venues/index.json), and [llms.txt](https://wgeng.site/venue-rank/llms.txt). Use the index to match names or aliases; follow the selected entry's `recordUrl` for JSON or `canonicalUrl` for a no-JavaScript HTML citation. For example, the stable ID `conf:icdcs` points to [ICDCS](https://wgeng.site/venue-rank/venues/conf/icdcs/). These links are available on the live site once this build is deployed.
+
+Do not pick the first match for an ambiguous acronym such as ATC or FSE. Cite each result's source, edition and snapshot retrieval date. An `unknown` result is not an explicit Unranked assessment. The documents are generated from the same versioned catalog as the browser UI; they do not depend on a live ranking service.
+
+An optional [MCP preview](apps/mcp/README.md) wraps the same catalog over Streamable HTTP for local testing. No MCP endpoint is deployed by GitHub Pages.
 
 ## You can use the library without a website.
 
@@ -37,11 +45,9 @@ Install the published library with `npm install venue-rank`. During development,
 import { searchVenues, getAssessments } from "venue-rank"
 
 const candidates = searchVenues("sigcom")
-const first = candidates[0]
-if (first) {
-  console.log(first.venue)
-  console.log(getAssessments(first.venue.id))
-}
+for (const { venue, match } of candidates) console.log(venue.id, venue.name, match)
+// Resolve the intended venue to a stable ID before interpreting its grades.
+console.log(getAssessments("conf:sigcomm"))
 ```
 
 The core package manifest identifies its public Git repository and the packages/core monorepo directory. The package README also links directly to its source. Version 0.1.1 includes these additions.
@@ -82,7 +88,7 @@ The CCF snapshot is pinned to an upstream commit. A future edition should receiv
 
 ## Publication has separate destinations.
 
-The core library is published on npm as venue-rank@0.1.0. Independent consumers install the published package. The static website is ready for GitHub Pages. The website uses https://wgeng.site/venue-rank/, inherited from the existing personal Pages domain. The public development repository is ViGeng/venue-rank. The deployment workflow is manually triggered. The Raycast extension was submitted in [raycast/extensions PR #33381](https://github.com/raycast/extensions/pull/33381). No public repository, npm publication, Pages deployment, or Store submission is implied by a successful local build.
+The core library is published on npm as venue-rank@0.1.1. Independent consumers install the published package. The static website is ready for GitHub Pages. The website uses https://wgeng.site/venue-rank/, inherited from the existing personal Pages domain. The public development repository is ViGeng/venue-rank. The Pages workflow runs on pushes to main and can also be triggered manually. The Raycast extension was submitted in [raycast/extensions PR #33381](https://github.com/raycast/extensions/pull/33381). No public repository, npm publication, Pages deployment, or Store submission is implied by a successful local build.
 
 The release guide in docs/RELEASING.md describes the sequence and the required publication identities. The metadata guide in docs/DATA.md explains source semantics and how to add another list. The implementation plan is in docs/PLAN.md.
 
@@ -96,6 +102,6 @@ CSRankings, Tsinghua, and HKUST assessments are not bundled in this edition. The
 
 ## Search engines can read the initial page.
 
-The production build includes the first 24 catalog results directly in its HTML, so crawlers do not need JavaScript to discover the page content. The interactive interface keeps the same search and detail behavior. The canonical URL consolidates search and filter query variants, and the build emits structured metadata, social sharing metadata, and [sitemap.xml](https://wgeng.site/venue-rank/sitemap.xml).
+The production build includes the first 24 catalog results directly in its HTML, so crawlers do not need JavaScript to discover the page content. The interactive interface keeps the same search and detail behavior. The canonical URL consolidates search and filter query variants, and per-venue pages have their own canonical URLs, and the build emits structured metadata, social sharing metadata, and [sitemap.xml](https://wgeng.site/venue-rank/sitemap.xml).
 
 The root domain robots.txt allows crawling. The owner can submit the sitemap through Google Search Console after verifying the property. These changes support crawling and indexing, but they do not establish that Google has indexed the site or guarantee a search position.
