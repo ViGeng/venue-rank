@@ -2,7 +2,8 @@ import { readFileSync } from "node:fs"
 import { defineConfig } from "vite"
 import { getDefaultCatalog } from "venue-rank"
 import { renderStaticShell } from "./src/shell.ts"
-import { renderSeoHead, siteUrl } from "./src/site.ts"
+import { renderSeoHead } from "./src/site.ts"
+import { publicCatalog } from "./src/public-catalog.ts"
 
 export default defineConfig({
   base: "./",
@@ -16,7 +17,9 @@ export default defineConfig({
       },
     },
     generateBundle() {
-      this.emitFile({ type: "asset", fileName: "sitemap.xml", source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${siteUrl}</loc></url></urlset>\n` })
+      for (const [fileName, source] of Object.entries(publicCatalog(getDefaultCatalog()))) {
+        this.emitFile({ type: "asset", fileName, source })
+      }
     },
   }],
 })
