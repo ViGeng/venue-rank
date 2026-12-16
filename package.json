@@ -5,7 +5,8 @@
   "type": "module",
   "workspaces": [
     "packages/core",
-    "apps/web"
+    "apps/web",
+    "apps/mcp"
   ],
   "engines": {
     "node": ">=22.14"
@@ -14,8 +15,9 @@
     "dev": "npm run build -w venue-rank && npm run dev -w @venue-rank/web",
     "build": "npm run build -w venue-rank && npm run build -w @venue-rank/web",
     "test": "vitest run",
+    "mcp:dev": "node apps/mcp/local.mjs",
     "lint": "eslint .",
-    "typecheck": "npm run build -w venue-rank && tsc -p packages/core/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
+    "typecheck": "npm run build -w venue-rank && tsc -p packages/core/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit && tsc -p apps/mcp/tsconfig.json --noEmit",
     "check:data": "python3 scripts/import-data.py --check",
     "data:build": "python3 scripts/import-data.py",
     "check": "npm run check:data && npm run lint && npm run typecheck && npm test && npm run build -w @venue-rank/web && npm run test:package",

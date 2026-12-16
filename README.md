@@ -35,6 +35,8 @@ The site build generates a [data access guide](https://wgeng.site/venue-rank/age
 
 Do not pick the first match for an ambiguous acronym such as ATC or FSE. Cite each result's source, edition and snapshot retrieval date. An `unknown` result is not an explicit Unranked assessment. The documents are generated from the same versioned catalog as the browser UI; they do not depend on a live ranking service.
 
+An optional [MCP preview](apps/mcp/README.md) wraps the same catalog over Streamable HTTP for local testing. No MCP endpoint is deployed by GitHub Pages.
+
 ## You can use the library without a website.
 
 Install the published library with `npm install venue-rank`. During development, the website resolves the local workspace package.
