@@ -27,7 +27,7 @@ const venueRecord = z.object({
 export const searchInput = z.strictObject({
   query: z.string().trim().min(1).max(256).describe("A venue acronym, name, or alias."),
   type: z.enum(["conference", "journal"]).optional(),
-  source: z.string().trim().min(1).max(64).optional().describe("Source ID, for example ccf-2026 or icore-2026."),
+  source: z.string().trim().min(1).max(64).optional().describe("The source ID can be ccf-2026, icore-2026 or tsinghua-2019."),
   grade: z.string().trim().min(1).max(128).optional().describe("Exact value on that source's scale; requires source."),
   limit: z.number().int().min(1).max(50).optional().describe("Maximum candidates; defaults to 10."),
 })

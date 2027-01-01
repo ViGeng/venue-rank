@@ -161,3 +161,13 @@ Anonymous registry metadata and archive verification passed, and a fresh-cache c
 ## The 0.1.1 downstreams were updated at 2026-11-19T16:51:40+01:00.
 
 The Pages workflow completed successfully, and all six public website files match the reviewed build. The separate Raycast extension was upgraded to the same published package, passed clean installation, official lint, and distribution build, and was pushed to the existing PR in commit 59e02ed891. The PR description provides package and immutable source links. Native Raycast testing remains with the author.
+
+## The local 0.1.2 build added Tsinghua TH-CPL at 2027-01-01T22:42:41+01:00.
+
+The plan for [issue #7](https://github.com/ViGeng/venue-rank/issues/7) was to verify the Tsinghua edition and show its grades alongside CCF and ICORE. Dataset 2027.01.01 maps 406 TH-CPL 2019 rows to 408 assessments across 407 venues. The website preserves both IJIS page references and the ICWS research track restriction. All previous assessments remain unchanged.
+
+The full project check passed, including 32 tests and an isolated installation of the local archive. Headless Chrome verified filters, shared links and reference text at desktop and mobile widths using a simulated clipboard. Vite reported a 544 kB JavaScript bundle that compresses to 72 kB. No npm publication, deployment or Raycast update occurred.
+
+## The TH-CPL release was integrated with the public catalog at 2027-01-01T22:48:25+01:00.
+
+The plan was to bring issue #7 onto the latest main branch and release the website and package. The website and local MCP preview now use the same 0.1.2 workspace package. All 35 tests passed after a clean install, and the production check validated 1,372 permanent HTML and JSON record pairs. Headless Chrome also verified that copied IJIS references preserve the permanent link and both TH-CPL pages. The reviewed package candidate has SHA-256 `bdb109633d21b513aeaaafd0b8eec2af292002d1fbbebe5594214a6f99030374`.

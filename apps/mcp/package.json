@@ -5,7 +5,7 @@
   "type": "module",
   "dependencies": {
     "@modelcontextprotocol/server": "2.5.0",
-    "venue-rank": "0.1.1",
+    "venue-rank": "0.1.2",
     "zod": "4.6.7"
   },
   "devDependencies": {

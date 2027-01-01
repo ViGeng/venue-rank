@@ -2,8 +2,17 @@ import type { AssessmentResult, VenueCatalog } from "venue-rank"
 import { escapeHtml, venuePath } from "./paths.ts"
 
 export function assessmentLabel(result: AssessmentResult): string {
-  if (result.status === "assessed") return result.assessments.map(a => a.value).join(" / ")
+  if (result.status === "assessed") return [...new Set(result.assessments.map(a => a.value))].join(" / ")
   return { "not-listed": "Not listed", unknown: "Not verified", "not-applicable": "Not applicable" }[result.status]
+}
+
+export function assessmentReference(result: AssessmentResult): string {
+  const heading = `${result.source.name} (${result.source.edition}): ${assessmentLabel(result)}`
+  const entries = result.assessments.map(a => {
+    const field = result.assessments.length > 1 ? a.area : undefined
+    return [field, a.note, a.url].filter(Boolean).join(" ")
+  })
+  return `${heading}\n${entries.join("\n") || result.source.publisherUrl}`
 }
 
 export function renderShell(brandMark: string): string {
@@ -31,15 +40,15 @@ export function renderShell(brandMark: string): string {
     </section>
     <section class="results-section" aria-labelledby="results-title">
       <h2 id="results-title" class="sr-only">Venue results</h2>
-      <div class="table-wrap"><table><thead><tr><th scope="col">Venue</th></tr></thead><tbody id="results"></tbody></table></div>
+      <div class="table-wrap" role="region" aria-labelledby="results-title" tabindex="0"><table><thead><tr><th scope="col">Venue</th></tr></thead><tbody id="results"></tbody></table></div>
       <div id="empty-state" class="empty-state" hidden><h3>No matching venues were found.</h3><p>Try another name or clear the filters.</p><button class="secondary-button" id="empty-reset">Clear the search</button></div>
       <button class="load-more secondary-button" id="load-more" hidden>Show more venues</button>
     </section>
   </main>
   <footer class="shell catalog-footer"><a href="./agent-guide/">Data access</a> · <a href="./venues/index.json">Venue index (JSON)</a></footer>
   <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-header"><button class="close-button" id="close-detail" aria-label="Close venue details">×</button></div><div id="detail-content"></div></dialog>
-  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-header"><h2 id="about-title">Data & sources</h2><button class="close-button" id="close-about" aria-label="Close data information">×</button></div><p class="dialog-intro">Each list keeps its own assessment scale. A dash means the assessment is not verified. N/A means the list does not apply to that venue type.</p><div id="source-information"></div><p class="about-scope">CSRankings, Tsinghua, and HKUST assessments are not included in this edition.</p><p class="dataset-line" id="about-version"></p></dialog>
-  <noscript><p class="shell">Venue Rank compares source-specific CCF and CORE / ICORE assessments. The table shows the first 24 venues in the bundled snapshot. Enable JavaScript for interactive search, or use the venue index to find a permanent venue page.</p></noscript>
+  <dialog id="about-dialog" aria-labelledby="about-title"><div class="dialog-header"><h2 id="about-title">Data & sources</h2><button class="close-button" id="close-about" aria-label="Close data information">×</button></div><p class="dialog-intro">Each list keeps its own assessment scale. A dash means the assessment is not verified. N/A means the list does not apply to that venue type.</p><div id="source-information"></div><p class="about-scope">CSRankings and HKUST assessments are not included in this edition.</p><p class="dataset-line" id="about-version"></p></dialog>
+  <noscript><p class="shell">Venue Rank compares assessments from CCF, CORE / ICORE and Tsinghua TH-CPL. The table shows the first 24 venues in the bundled snapshot. Enable JavaScript for interactive search, or use the venue index to find a permanent venue page.</p></noscript>
 `
 }
 

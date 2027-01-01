@@ -41,7 +41,7 @@ function venueHtml(catalog: VenueCatalog, venue: Venue): string {
       ${entries ? `<ul>${entries}</ul>` : ""}
       <p>${h(source.note)}</p>
       <p>Source snapshot retrieved <time datetime="${h(source.retrievedAt)}">${h(source.retrievedAt)}</time>.
-      <a href="${h(source.publisherUrl)}">Publisher</a> · <a href="${h(source.dataUrl)}">Snapshot provenance</a></p>
+      <a href="${h(source.publisherUrl)}">Publisher</a>${source.dataUrl === source.publisherUrl ? "" : ` · <a href="${h(source.dataUrl)}">Snapshot provenance</a>`}</p>
     </section>`
   }).join("")
   return page(title, siteUrl + venuePath(venue.id), root, `

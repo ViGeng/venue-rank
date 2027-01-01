@@ -1,6 +1,6 @@
 {
   "name": "venue-rank",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Offline computer science venue search and source-specific assessments, with bundled versioned metadata.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -41,6 +41,8 @@
     "ccf",
     "core",
     "icore",
+    "tsinghua",
+    "th-cpl",
     "conference",
     "journal",
     "ranking",
