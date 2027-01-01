@@ -83,6 +83,38 @@ def dblp_key(url):
     if len(pieces) < 2 or pieces[0] not in ('conf', 'journals'): return None
     return pieces[0] + ':' + '/'.join(pieces[1:])
 
+def add_tsinghua(venues, assessments):
+    snapshot = json.loads((RAW / 'tsinghua-2019.json').read_text())
+    source_id = 'tsinghua-2019'
+    for venue in snapshot['newVenues']:
+        if venue['id'] in venues:
+            raise ValueError(f'The TH-CPL venue already exists: {venue["id"]}')
+        venues[venue['id']] = venue
+    for key, aliases in snapshot['aliases'].items():
+        venues[key]['aliases'].extend(aliases)
+
+    # Each table represents one field, venue type and grade. Two rows name separate series.
+    for table in snapshot['tables']:
+        for row in table['rows']:
+            for key in row['venueIds']:
+                if key not in venues or venues[key]['type'] != table['type']:
+                    raise ValueError(f'Invalid TH-CPL venue on page {row["page"]}: {key}')
+                assessment = {
+                    'venueId': key, 'sourceId': source_id, 'value': table['grade'],
+                    'url': f'{snapshot["url"]}#page={row["page"]}', 'area': table['area'],
+                }
+                if 'note' in row: assessment['note'] = row['note']
+                assessments.append(assessment)
+    return {
+        'id': source_id, 'name': 'Tsinghua', 'edition': '2019', 'kind': 'grade',
+        'labels': ['A', 'B'], 'appliesTo': ['conference', 'journal'], 'coverage': 'partial',
+        'publisherUrl': snapshot['url'], 'dataUrl': snapshot['url'],
+        'retrievedAt': snapshot['retrievedAt'], 'revision': snapshot['sha256'],
+        'note': "Tsinghua University’s Computer Science Degree Evaluation Subcommittee approved TH-CPL on " +
+                snapshot['approvedAt'] + '. The list gives conferences and journals A or B in ten research areas. '
+                'Each assessment links to its page in the original PDF. Missing associations are not verified.',
+    }
+
 def build():
     ccf = json.loads((RAW / 'ccf-2026.json').read_text())
     core = json.loads((RAW / 'icore-2026.json').read_text())
@@ -165,11 +197,13 @@ def build():
         assessment = {'venueId': key, 'sourceId': 'icore-2026', 'value': row['rank'], 'url': CORE_BASE + row['id'] + '/'}
         if row['area'] not in ('0', 'N/A', ''): assessment['area'] = row['area']
         assessments.append(assessment)
+    tsinghua = add_tsinghua(venues, assessments)
     for venue in venues.values(): venue['aliases'] = sorted(set(venue['aliases']) - {venue['name'], venue['acronym']})
     labels = sorted({r['rank'] for r in core['rows']})
     sources = [
         {'id': 'ccf-2026', 'name': 'CCF', 'edition': '2026', 'kind': 'grade', 'labels': ['A', 'B', 'C'], 'appliesTo': ['conference', 'journal'], 'coverage': 'partial', 'publisherUrl': 'https://www.ccf.org.cn/Academic_Evaluation/By_category/', 'dataUrl': ccf['upstream'], 'retrievedAt': ccf['retrievedAt'], 'revision': ccf['revision'], 'note': 'The 2026 community transcription is provided by CCFrank. Its completeness has not been independently audited, so missing assessments are not verified. Conference grades refer to the main eligible publication track.'},
         {'id': 'icore-2026', 'name': 'CORE / ICORE', 'edition': 'ICORE2026', 'kind': 'grade', 'labels': labels, 'appliesTo': ['conference'], 'coverage': 'partial', 'publisherUrl': CORE_BASE, 'dataUrl': core['pages'][0]['url'], 'retrievedAt': core['retrievedAt'], 'note': 'The official ICORE2026 portal snapshot includes all ' + str(len(core['rows'])) + ' records. Identities are joined only by exact DBLP references or exact titles. Unresolved associations remain separate, so missing assessments are not verified. Original labels such as Unranked are retained.'},
+        tsinghua,
     ]
     payload = {'schemaVersion': 1, 'version': max(source['retrievedAt'] for source in sources).replace('-', '.'), 'venues': sorted(venues.values(), key=lambda v: v['id']), 'sources': sources, 'assessments': sorted(assessments, key=lambda a: (a['venueId'], a['sourceId']))}
     serialized = json.dumps(payload, ensure_ascii=False, indent=2) + '\n'

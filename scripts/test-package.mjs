@@ -30,6 +30,8 @@ try {
     assert.equal(typeof engineOnly, 'function')
     const snapshot = (await import('venue-rank/data', { with: { type: 'json' } })).default
     assert.equal(snapshot.schemaVersion, 1)
+    assert.deepEqual(snapshot, bundledDataset)
+    assert.equal(searchVenues("RSS", { sourceId: "tsinghua-2019", value: "A" })[0].venue.id, "conf:rss")
     console.log('The ESM package, engine entry point, and JSON export work offline.')
   `
   execFileSync(process.execPath, ["--input-type=module", "-e", test], { cwd: consumer, stdio: "inherit" })

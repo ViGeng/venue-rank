@@ -39,6 +39,12 @@ The bundled ICORE2026 assessment facts were retrieved from the public Computing 
 
 The portal identifies its publisher as Computing Research & Education. Its original material remains subject to the publisher's terms. The project's MIT license applies to project code and does not grant additional rights over third-party material. Venue Rank does not redistribute the portal's HTML, logos, reviews, or submissions.
 
+## Tsinghua TH-CPL
+
+Tsinghua University’s Computer Science Degree Evaluation Subcommittee approved [清华大学计算机学科群推荐学术会议和期刊列表 (TH-CPL)](https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf) on 2019-08-13. Venue Rank retrieved the PDF on 2027-01-01. It records the committee’s A and B assessments by venue and research area, with links to the original pages.
+
+The PDF does not state a redistribution license. Venue Rank does not include the PDF or its explanatory text. The project’s MIT license covers the code and grants no additional rights over the committee’s material.
+
 ## Other lists
 
-CSRankings data is not redistributed. Its FAQ describes restrictive redistribution terms. Tsinghua and HKUST data is not included until a specific source and edition have been established. The engine supports inclusion lists and additional grading schemes without asserting results for unconfigured sources.
+CSRankings data is not redistributed. Its FAQ describes restrictive redistribution terms. HKUST data requires a specific source and edition before inclusion. The engine supports inclusion lists and additional grading schemes without asserting results for unconfigured sources.

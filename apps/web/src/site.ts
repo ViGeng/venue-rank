@@ -1,6 +1,6 @@
 import { siteUrl } from "./paths.ts"
-const title = "Venue Rank | CCF and CORE / ICORE Conference & Journal Rankings"
-const description = "Search computer science conference and journal rankings by acronym or name. Compare CCF 2026 and ICORE2026 grades with source links and versioned metadata."
+const title = "Venue Rank | CCF, CORE / ICORE and Tsinghua Rankings"
+const description = "Search computer science conference and journal rankings by acronym or name. Compare CCF 2026, ICORE2026 and Tsinghua TH-CPL 2019 grades with links to each source."
 
 export function renderSeoHead(): string {
   const schema = {
@@ -18,7 +18,7 @@ export function renderSeoHead(): string {
     <link rel="sitemap" type="application/xml" href="${siteUrl}sitemap.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Venue Rank" />
-    <meta property="og:title" content="Venue Rank · CCF and ICORE Rankings" />
+    <meta property="og:title" content="${title}" />
     <meta property="og:description" content="${description}" />
     <meta property="og:url" content="${siteUrl}" />
     <meta property="og:image" content="${siteUrl}social-icon.png" />
@@ -26,7 +26,7 @@ export function renderSeoHead(): string {
     <meta property="og:image:height" content="512" />
     <meta property="og:image:alt" content="The monochrome Venue Rank lettermark." />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Venue Rank · CCF and ICORE Rankings" />
+    <meta name="twitter:title" content="${title}" />
     <meta name="twitter:description" content="${description}" />
     <meta name="twitter:image" content="${siteUrl}social-icon.png" />
     <script type="application/ld+json">${JSON.stringify(schema)}</script>`

@@ -1,0 +1,738 @@
+{
+  "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+  "approvedAt": "2019-08-13",
+  "retrievedAt": "2027-01-01",
+  "sha256": "3b8444155569493343c6303e56434c195b40cb60d08b1faf5986b33537b11f2b",
+  "newVenues": [
+    {"id": "tsinghua:iedm", "name": "IEEE International Electron Devices Meeting", "acronym": "IEDM", "type": "conference", "aliases": []},
+    {"id": "conf:isscc", "name": "International Solid-State Circuits Conference", "acronym": "ISSCC", "type": "conference", "aliases": [], "dblp": "https://dblp.org/db/conf/isscc/"},
+    {"id": "journals:cluster", "name": "Cluster Computing", "acronym": "", "type": "journal", "aliases": [], "dblp": "https://dblp.org/db/journals/cluster/"},
+    {"id": "conf:acmicn", "name": "ACM Conference on Information Centric Networking", "acronym": "ICN", "type": "conference", "aliases": ["ACM ICN"], "dblp": "https://dblp.org/db/conf/acmicn/"},
+    {"id": "journals:tvt", "name": "IEEE Transactions on Vehicular Technology", "acronym": "TVT", "type": "journal", "aliases": [], "dblp": "https://dblp.org/db/journals/tvt/"},
+    {"id": "journals:taes", "name": "IEEE Transactions on Aerospace and Electronic Systems", "acronym": "TAES", "type": "journal", "aliases": [], "dblp": "https://dblp.org/db/journals/taes/"},
+    {"id": "tsinghua:tongxin-xuebao", "name": "通信学报", "acronym": "", "type": "journal", "aliases": ["Journal on Communications"]},
+    {"id": "tsinghua:mima-xuebao", "name": "密码学报", "acronym": "", "type": "journal", "aliases": ["Journal of Cryptologic Research"]},
+    {"id": "conf:swat", "name": "Scandinavian Symposium on Algorithm Theory", "acronym": "SWAT", "type": "conference", "aliases": ["Scandinavian Workshop on Algorithm Theory"], "dblp": "https://dblp.org/db/conf/swat/"},
+    {"id": "tsinghua:ruanjian-xuebao", "name": "软件学报", "acronym": "", "type": "journal", "aliases": ["Journal of Software"]},
+    {"id": "conf:rss", "name": "Robotics: Science and Systems", "acronym": "RSS", "type": "conference", "aliases": [], "dblp": "https://dblp.org/db/conf/rss/"},
+    {"id": "tsinghua:zhineng-xitong-xuebao", "name": "智能系统学报", "acronym": "", "type": "journal", "aliases": ["CAAI Transactions on Intelligent Systems"]},
+    {"id": "tsinghua:zhongwen-xinxi-xuebao", "name": "中文信息学报", "acronym": "", "type": "journal", "aliases": ["Journal of Chinese Information Processing"]},
+    {"id": "tsinghua:jisuanji-fuzhu-sheji-yu-tuxingxue-xuebao", "name": "计算机辅助设计与图形学学报", "acronym": "", "type": "journal", "aliases": ["Journal of Computer-Aided Design & Computer Graphics"]},
+    {"id": "tsinghua:zhongguo-tuxiang-tuxing-xuebao", "name": "中国图像图形学报", "acronym": "", "type": "journal", "aliases": ["中国图象图形学报", "Journal of Image and Graphics"]},
+    {"id": "tsinghua:tuxue-xuebao", "name": "图学学报", "acronym": "", "type": "journal", "aliases": ["Journal of Graphics"]},
+    {"id": "tsinghua:science-china", "name": "Science China", "acronym": "", "type": "journal", "aliases": []},
+    {"id": "tsinghua:zhongguo-kexue", "name": "中国科学", "acronym": "", "type": "journal", "aliases": []},
+    {"id": "tsinghua:tsinghua-science-and-technology", "name": "Tsinghua Science and Technology", "acronym": "", "type": "journal", "aliases": []},
+    {"id": "tsinghua:jisuanji-xuebao", "name": "计算机学报", "acronym": "", "type": "journal", "aliases": ["Chinese Journal of Computers"]},
+    {"id": "tsinghua:jisuanji-yanjiu-yu-fazhan", "name": "计算机研究与发展", "acronym": "", "type": "journal", "aliases": ["Journal of Computer Research and Development"]},
+    {"id": "tsinghua:dianzi-xuebao", "name": "电子学报", "acronym": "", "type": "journal", "aliases": ["Acta Electronica Sinica"]},
+    {"id": "tsinghua:zidonghua-xuebao", "name": "自动化学报", "acronym": "", "type": "journal", "aliases": ["Acta Automatica Sinica"]},
+    {"id": "tsinghua:xitong-fangzhen-xuebao", "name": "系统仿真学报", "acronym": "", "type": "journal", "aliases": ["Journal of System Simulation"]},
+    {"id": "tsinghua:qinghua-daxue-xuebao-ziran-kexue", "name": "清华大学学报（自然科学版）", "acronym": "", "type": "journal", "aliases": ["Journal of Tsinghua University (Science and Technology)"]}
+  ],
+  "aliases": {
+    "journals:pc": ["PARCO"],
+    "journals:tomccap": ["TOMCCAP"],
+    "conf:innovations": ["ITCS/ICS", "Innovations in Computer Science"],
+    "conf:sigsoft": ["FSE/ESEC"],
+    "conf:IEEEscc": ["SCC", "IEEE International Conference on Services Computing"],
+    "conf:sigmod": ["ACM Conference on Management of Data"],
+    "journals:jsis": ["J. Strategic Inf. Sys."],
+    "conf:icb": ["ICB"],
+    "journals:eswa": ["Expert Syst. Appl."],
+    "journals:csl": ["Computer Speech and Language"],
+    "conf:eurographics": ["EG"],
+    "conf:si3d": ["SI3D", "ACM Symposium on Interactive 3D Graphics"],
+    "journals:cg": ["CG"],
+    "journals:speech": ["Speech Com"],
+    "journals:lgrs": ["GRSL"]
+  },
+  "tables": [
+    {
+      "area": "High Performance Computing",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 1, "venueIds": ["conf:isca"]},
+        {"page": 1, "venueIds": ["conf:fast"]},
+        {"page": 2, "venueIds": ["conf:asplos"]},
+        {"page": 2, "venueIds": ["conf:eurosys"]},
+        {"page": 2, "venueIds": ["conf:hpca"]},
+        {"page": 2, "venueIds": ["conf:sigmetrics"]},
+        {"page": 2, "venueIds": ["conf:fpga"]},
+        {"page": 2, "venueIds": ["conf:usenix"]},
+        {"page": 2, "venueIds": ["conf:micro"]},
+        {"page": 2, "venueIds": ["conf:sc"]},
+        {"page": 2, "venueIds": ["conf:ppopp"]},
+        {"page": 2, "venueIds": ["conf:dac"]}
+      ]
+    },
+    {
+      "area": "High Performance Computing",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 2, "venueIds": ["conf:hpdc"]},
+        {"page": 2, "venueIds": ["conf:cloud"]},
+        {"page": 2, "venueIds": ["conf:rtas"]},
+        {"page": 2, "venueIds": ["conf:mss"]},
+        {"page": 2, "venueIds": ["conf:cgo"]},
+        {"page": 2, "venueIds": ["conf:IEEEpact"]},
+        {"page": 2, "venueIds": ["conf:codes"]},
+        {"page": 2, "venueIds": ["conf:podc"]},
+        {"page": 2, "venueIds": ["conf:vee"]},
+        {"page": 2, "venueIds": ["conf:ipps"]},
+        {"page": 2, "venueIds": ["conf:ics"]},
+        {"page": 2, "venueIds": ["conf:date"]},
+        {"page": 2, "venueIds": ["conf:spaa"]},
+        {"page": 2, "venueIds": ["conf:performance"]},
+        {"page": 2, "venueIds": ["conf:icdcs"]},
+        {"page": 2, "venueIds": ["conf:iccad"]},
+        {"page": 2, "venueIds": ["conf:ccgrid"]},
+        {"page": 2, "venueIds": ["conf:hotchips"]},
+        {"page": 2, "venueIds": ["conf:cluster"]},
+        {"page": 2, "venueIds": ["conf:aspdac"]},
+        {"page": 2, "venueIds": ["conf:islped"]},
+        {"page": 3, "venueIds": ["conf:IEEEcloud"]},
+        {"page": 3, "venueIds": ["conf:rtss"]},
+        {"page": 3, "venueIds": ["conf:iccd"]},
+        {"page": 3, "venueIds": ["conf:iscas"]},
+        {"page": 3, "venueIds": ["conf:ispd"]},
+        {"page": 3, "venueIds": ["conf:icpp"]},
+        {"page": 3, "venueIds": ["tsinghua:iedm"]},
+        {"page": 3, "venueIds": ["conf:isscc"]}
+      ]
+    },
+    {
+      "area": "High Performance Computing",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 3, "venueIds": ["journals:tocs"]},
+        {"page": 3, "venueIds": ["journals:tpds"]},
+        {"page": 3, "venueIds": ["journals:tc"]},
+        {"page": 3, "venueIds": ["journals:tcad"]},
+        {"page": 3, "venueIds": ["journals:tos"]}
+      ]
+    },
+    {
+      "area": "High Performance Computing",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 3, "venueIds": ["journals:taas"]},
+        {"page": 3, "venueIds": ["journals:jpdc"]},
+        {"page": 3, "venueIds": ["journals:tvlsi"]},
+        {"page": 3, "venueIds": ["journals:taco"]},
+        {"page": 3, "venueIds": ["journals:pc"]},
+        {"page": 3, "venueIds": ["journals:tcc"]},
+        {"page": 3, "venueIds": ["journals:jetc"]},
+        {"page": 3, "venueIds": ["journals:cluster"]}
+      ]
+    },
+    {
+      "area": "Computer Networks",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 3, "venueIds": ["conf:sigcomm"]},
+        {"page": 3, "venueIds": ["conf:nsdi"]},
+        {"page": 3, "venueIds": ["conf:mobicom"]},
+        {"page": 4, "venueIds": ["conf:mobisys"]},
+        {"page": 4, "venueIds": ["conf:imc"]},
+        {"page": 4, "venueIds": ["conf:ipsn"]},
+        {"page": 4, "venueIds": ["conf:sensys"]},
+        {"page": 4, "venueIds": ["conf:infocom"]},
+        {"page": 4, "venueIds": ["conf:conext"]},
+        {"page": 4, "venueIds": ["conf:icnp"]}
+      ]
+    },
+    {
+      "area": "Computer Networks",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 4, "venueIds": ["conf:mobihoc"]},
+        {"page": 4, "venueIds": ["conf:hotnets"]},
+        {"page": 4, "venueIds": ["conf:globecom"]},
+        {"page": 4, "venueIds": ["conf:icc"]},
+        {"page": 4, "venueIds": ["conf:nossdav"]},
+        {"page": 4, "venueIds": ["conf:secon"]},
+        {"page": 4, "venueIds": ["conf:networking"]},
+        {"page": 4, "venueIds": ["conf:wowmom"]},
+        {"page": 4, "venueIds": ["conf:wcnc"]},
+        {"page": 4, "venueIds": ["conf:ancs"]},
+        {"page": 4, "venueIds": ["conf:iwqos"]},
+        {"page": 4, "venueIds": ["conf:wiopt"]},
+        {"page": 4, "venueIds": ["conf:acmicn"]},
+        {"page": 4, "venueIds": ["conf:cnsm"]}
+      ]
+    },
+    {
+      "area": "Computer Networks",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 4, "venueIds": ["journals:jsac"]},
+        {"page": 4, "venueIds": ["journals:tmc"]},
+        {"page": 4, "venueIds": ["journals:ton"]},
+        {"page": 4, "venueIds": ["journals:tcom"]}
+      ]
+    },
+    {
+      "area": "Computer Networks",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 5, "venueIds": ["journals:twc"]},
+        {"page": 5, "venueIds": ["journals:winet"]},
+        {"page": 5, "venueIds": ["journals:tosn"]},
+        {"page": 5, "venueIds": ["journals:jnca"]},
+        {"page": 5, "venueIds": ["journals:cn"]},
+        {"page": 5, "venueIds": ["journals:adhoc"]},
+        {"page": 5, "venueIds": ["journals:tnsm"]},
+        {"page": 5, "venueIds": ["journals:comcom"]},
+        {"page": 5, "venueIds": ["journals:monet"]},
+        {"page": 5, "venueIds": ["journals:tomccap"]},
+        {"page": 5, "venueIds": ["journals:toit"]},
+        {"page": 5, "venueIds": ["journals:tvt"]},
+        {"page": 5, "venueIds": ["journals:taes"]},
+        {"page": 5, "venueIds": ["journals:iotj"]},
+        {"page": 5, "venueIds": ["tsinghua:tongxin-xuebao"]}
+      ]
+    },
+    {
+      "area": "Network and Information Security",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 5, "venueIds": ["conf:sp"]},
+        {"page": 5, "venueIds": ["conf:ndss"]},
+        {"page": 5, "venueIds": ["conf:uss"]},
+        {"page": 5, "venueIds": ["conf:ccs"]},
+        {"page": 5, "venueIds": ["conf:eurocrypt"]},
+        {"page": 5, "venueIds": ["conf:crypto"]},
+        {"page": 5, "venueIds": ["conf:ches"]},
+        {"page": 5, "venueIds": ["conf:asiacrypt"]}
+      ]
+    },
+    {
+      "area": "Network and Information Security",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 5, "venueIds": ["conf:soups"]},
+        {"page": 5, "venueIds": ["conf:fc"]},
+        {"page": 5, "venueIds": ["conf:pet"]},
+        {"page": 5, "venueIds": ["conf:tcc"]},
+        {"page": 6, "venueIds": ["conf:pkc"]},
+        {"page": 6, "venueIds": ["conf:dimva"]},
+        {"page": 6, "venueIds": ["conf:csfw"]},
+        {"page": 6, "venueIds": ["conf:fse"]},
+        {"page": 6, "venueIds": ["conf:esorics"]},
+        {"page": 6, "venueIds": ["conf:dsn"]},
+        {"page": 6, "venueIds": ["conf:raid"]},
+        {"page": 6, "venueIds": ["conf:im"]},
+        {"page": 6, "venueIds": ["conf:ctrsa"]},
+        {"page": 6, "venueIds": ["conf:acsac"]},
+        {"page": 6, "venueIds": ["conf:pam"]},
+        {"page": 6, "venueIds": ["conf:sacrypt"]},
+        {"page": 6, "venueIds": ["conf:asiaccs"]},
+        {"page": 6, "venueIds": ["conf:wisec"]},
+        {"page": 6, "venueIds": ["conf:acns"]},
+        {"page": 6, "venueIds": ["conf:ih"]},
+        {"page": 6, "venueIds": ["conf:sec"]},
+        {"page": 6, "venueIds": ["conf:noms"]}
+      ]
+    },
+    {
+      "area": "Network and Information Security",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 6, "venueIds": ["journals:tifs"]},
+        {"page": 6, "venueIds": ["journals:joc"]},
+        {"page": 6, "venueIds": ["journals:tdsc"]}
+      ]
+    },
+    {
+      "area": "Network and Information Security",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 6, "venueIds": ["journals:compsec"]},
+        {"page": 6, "venueIds": ["journals:jcs"]},
+        {"page": 6, "venueIds": ["journals:tissec"]},
+        {"page": 6, "venueIds": ["tsinghua:mima-xuebao"]}
+      ]
+    },
+    {
+      "area": "Theoretical Computer Science",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 7, "venueIds": ["conf:stoc"]},
+        {"page": 7, "venueIds": ["conf:focs"]},
+        {"page": 7, "venueIds": ["conf:soda"]},
+        {"page": 7, "venueIds": ["conf:cav"]},
+        {"page": 7, "venueIds": ["conf:lics"]},
+        {"page": 7, "venueIds": ["conf:coco"]},
+        {"page": 7, "venueIds": ["conf:icalp"]}
+      ]
+    },
+    {
+      "area": "Theoretical Computer Science",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 7, "venueIds": ["conf:sat"]},
+        {"page": 7, "venueIds": ["conf:cade", "conf:ijcar"], "note": "TH-CPL lists CADE and IJCAR together."},
+        {"page": 7, "venueIds": ["conf:compgeom"]},
+        {"page": 7, "venueIds": ["conf:concur"]},
+        {"page": 7, "venueIds": ["conf:stacs"]},
+        {"page": 7, "venueIds": ["conf:esa"]},
+        {"page": 7, "venueIds": ["conf:csl"]},
+        {"page": 7, "venueIds": ["conf:fmcad"]},
+        {"page": 7, "venueIds": ["conf:innovations"]},
+        {"page": 7, "venueIds": ["conf:swat", "conf:wads"], "note": "TH-CPL lists SWAT and WADS together."},
+        {"page": 7, "venueIds": ["conf:isit"]}
+      ]
+    },
+    {
+      "area": "Theoretical Computer Science",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 7, "venueIds": ["journals:siamcomp"]},
+        {"page": 7, "venueIds": ["journals:tit"]},
+        {"page": 7, "venueIds": ["journals:talg"]},
+        {"page": 7, "venueIds": ["journals:iandc"]}
+      ]
+    },
+    {
+      "area": "Theoretical Computer Science",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 7, "venueIds": ["journals:toms"]},
+        {"page": 7, "venueIds": ["journals:jcss"]},
+        {"page": 7, "venueIds": ["journals:fgcs"]},
+        {"page": 7, "venueIds": ["journals:algorithmica"]},
+        {"page": 8, "venueIds": ["journals:cc"]},
+        {"page": 8, "venueIds": ["journals:informs"]},
+        {"page": 8, "venueIds": ["journals:tocl"]},
+        {"page": 8, "venueIds": ["journals:grid"]},
+        {"page": 8, "venueIds": ["journals:fmsd"]},
+        {"page": 8, "venueIds": ["journals:jgo"]},
+        {"page": 8, "venueIds": ["journals:jsc"]},
+        {"page": 8, "venueIds": ["journals:fac"]},
+        {"page": 8, "venueIds": ["journals:tcs"]}
+      ]
+    },
+    {
+      "area": "System Software and Software Engineering",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 8, "venueIds": ["conf:osdi"]},
+        {"page": 8, "venueIds": ["conf:icse"]},
+        {"page": 8, "venueIds": ["conf:sosp"]},
+        {"page": 8, "venueIds": ["conf:popl"]},
+        {"page": 8, "venueIds": ["conf:pldi"]},
+        {"page": 8, "venueIds": ["conf:sigsoft"]},
+        {"page": 8, "venueIds": ["conf:issta"]},
+        {"page": 8, "venueIds": ["conf:oopsla"]},
+        {"page": 8, "venueIds": ["conf:kbse"]}
+      ]
+    },
+    {
+      "area": "System Software and Software Engineering",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 8, "venueIds": ["conf:msr"]},
+        {"page": 8, "venueIds": ["conf:wcre"]},
+        {"page": 8, "venueIds": ["conf:middleware"]},
+        {"page": 8, "venueIds": ["conf:ease"]},
+        {"page": 8, "venueIds": ["conf:iwpc"]},
+        {"page": 8, "venueIds": ["conf:icsm"]},
+        {"page": 8, "venueIds": ["conf:ispass"]},
+        {"page": 8, "venueIds": ["conf:ecoop"]},
+        {"page": 9, "venueIds": ["conf:icst"]},
+        {"page": 9, "venueIds": ["conf:icfp"]},
+        {"page": 9, "venueIds": ["conf:re"]},
+        {"page": 9, "venueIds": ["conf:caise"]},
+        {"page": 9, "venueIds": ["conf:hotos"]},
+        {"page": 9, "venueIds": ["conf:etaps"]},
+        {"page": 9, "venueIds": ["conf:vmcai"]},
+        {"page": 9, "venueIds": ["conf:issre"]},
+        {"page": 9, "venueIds": ["conf:models"]},
+        {"page": 9, "venueIds": ["conf:esem"]},
+        {"page": 9, "venueIds": ["conf:fm"]},
+        {"page": 9, "venueIds": ["conf:emsoft"]},
+        {"page": 9, "venueIds": ["conf:IEEEscc"]},
+        {"page": 9, "venueIds": ["conf:icws"], "note": "The TH-CPL grade applies only to the research track."},
+        {"page": 9, "venueIds": ["conf:cp"]},
+        {"page": 9, "venueIds": ["conf:atva"]}
+      ]
+    },
+    {
+      "area": "System Software and Software Engineering",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 9, "venueIds": ["journals:tse"]},
+        {"page": 9, "venueIds": ["journals:tosem"]},
+        {"page": 9, "venueIds": ["journals:toplas"]}
+      ]
+    },
+    {
+      "area": "System Software and Software Engineering",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 9, "venueIds": ["journals:tsc"]},
+        {"page": 9, "venueIds": ["journals:infsof"]},
+        {"page": 9, "venueIds": ["journals:ese"]},
+        {"page": 9, "venueIds": ["journals:sosym"]},
+        {"page": 9, "venueIds": ["journals:re"]},
+        {"page": 9, "venueIds": ["journals:jss"]},
+        {"page": 9, "venueIds": ["journals:ase"]},
+        {"page": 9, "venueIds": ["journals:scp"]},
+        {"page": 9, "venueIds": ["journals:sttt"]},
+        {"page": 9, "venueIds": ["journals:stvr"]},
+        {"page": 10, "venueIds": ["journals:spe"]},
+        {"page": 10, "venueIds": ["tsinghua:ruanjian-xuebao"]}
+      ]
+    },
+    {
+      "area": "Database and Data Mining",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 10, "venueIds": ["conf:sigmod"]},
+        {"page": 10, "venueIds": ["conf:kdd"]},
+        {"page": 10, "venueIds": ["conf:sigir"]},
+        {"page": 10, "venueIds": ["conf:wsdm"]},
+        {"page": 10, "venueIds": ["conf:vldb"]},
+        {"page": 10, "venueIds": ["conf:icde"]},
+        {"page": 10, "venueIds": ["conf:pods"]}
+      ]
+    },
+    {
+      "area": "Database and Data Mining",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 10, "venueIds": ["conf:semweb"]},
+        {"page": 10, "venueIds": ["conf:cikm"]},
+        {"page": 10, "venueIds": ["conf:sdm"]},
+        {"page": 10, "venueIds": ["conf:icdt"]},
+        {"page": 10, "venueIds": ["conf:icdm"]},
+        {"page": 10, "venueIds": ["conf:ecir"]},
+        {"page": 10, "venueIds": ["conf:edbt"]},
+        {"page": 10, "venueIds": ["conf:cidr"]},
+        {"page": 10, "venueIds": ["conf:dasfaa"]}
+      ]
+    },
+    {
+      "area": "Database and Data Mining",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 10, "venueIds": ["journals:tkde"]},
+        {"page": 10, "venueIds": ["journals:vldb"]},
+        {"page": 10, "venueIds": ["journals:tods"]},
+        {"page": 10, "venueIds": ["journals:tois"]}
+      ]
+    },
+    {
+      "area": "Database and Data Mining",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 11, "venueIds": ["journals:iam"]},
+        {"page": 11, "venueIds": ["journals:ejis"]},
+        {"page": 11, "venueIds": ["journals:gis"]},
+        {"page": 11, "venueIds": ["journals:jsis"]},
+        {"page": 11, "venueIds": ["journals:jasis"]},
+        {"page": 11, "venueIds": ["journals:ipm"]},
+        {"page": 11, "venueIds": ["journals:is"]},
+        {"page": 11, "venueIds": ["journals:ws"]},
+        {"page": 11, "venueIds": ["journals:datamine"]},
+        {"page": 11, "venueIds": ["journals:kais"]},
+        {"page": 11, "venueIds": ["journals:tkdd"]},
+        {"page": 11, "venueIds": ["journals:aei"]},
+        {"page": 11, "venueIds": ["journals:ijis"]},
+        {"page": 11, "venueIds": ["journals:tweb"]},
+        {"page": 11, "venueIds": ["journals:isci"]},
+        {"page": 11, "venueIds": ["journals:geoinformatica"]},
+        {"page": 11, "venueIds": ["journals:dke"]}
+      ]
+    },
+    {
+      "area": "Artificial Intelligence and Pattern Recognition",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 11, "venueIds": ["conf:cvpr"]},
+        {"page": 11, "venueIds": ["conf:iccv"]},
+        {"page": 11, "venueIds": ["conf:icml"]},
+        {"page": 11, "venueIds": ["conf:acl"]},
+        {"page": 11, "venueIds": ["conf:eccv"]},
+        {"page": 11, "venueIds": ["conf:colt"]},
+        {"page": 11, "venueIds": ["conf:nips"]},
+        {"page": 11, "venueIds": ["conf:aaai"]},
+        {"page": 11, "venueIds": ["conf:emnlp"]},
+        {"page": 11, "venueIds": ["conf:icra"]},
+        {"page": 11, "venueIds": ["conf:iclr"]},
+        {"page": 11, "venueIds": ["conf:rss"]}
+      ]
+    },
+    {
+      "area": "Artificial Intelligence and Pattern Recognition",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 12, "venueIds": ["conf:bmvc"]},
+        {"page": 12, "venueIds": ["conf:aistats"]},
+        {"page": 12, "venueIds": ["conf:naacl"]},
+        {"page": 12, "venueIds": ["conf:ijcai"]},
+        {"page": 12, "venueIds": ["conf:atal"]},
+        {"page": 12, "venueIds": ["conf:aips"]},
+        {"page": 12, "venueIds": ["conf:icb"]},
+        {"page": 12, "venueIds": ["conf:gecco"]},
+        {"page": 12, "venueIds": ["conf:icpr"]},
+        {"page": 12, "venueIds": ["conf:fgr"]},
+        {"page": 12, "venueIds": ["conf:icdar"]},
+        {"page": 12, "venueIds": ["conf:iros"]},
+        {"page": 12, "venueIds": ["conf:coling"]},
+        {"page": 12, "venueIds": ["conf:ijcnn"]},
+        {"page": 12, "venueIds": ["conf:uai"]},
+        {"page": 12, "venueIds": ["conf:alt"]},
+        {"page": 12, "venueIds": ["conf:recsys"]}
+      ]
+    },
+    {
+      "area": "Artificial Intelligence and Pattern Recognition",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 12, "venueIds": ["journals:pami"]},
+        {"page": 12, "venueIds": ["journals:ijcv"]},
+        {"page": 12, "venueIds": ["journals:jmlr"]},
+        {"page": 12, "venueIds": ["journals:trob"]},
+        {"page": 12, "venueIds": ["journals:ai"]},
+        {"page": 12, "venueIds": ["journals:taslp"]}
+      ]
+    },
+    {
+      "area": "Artificial Intelligence and Pattern Recognition",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 12, "venueIds": ["journals:tec"]},
+        {"page": 12, "venueIds": ["journals:tnn"]},
+        {"page": 12, "venueIds": ["journals:tcyb"]},
+        {"page": 12, "venueIds": ["journals:tfs"]},
+        {"page": 13, "venueIds": ["journals:pr"]},
+        {"page": 13, "venueIds": ["journals:taffco"]},
+        {"page": 13, "venueIds": ["journals:jbi"]},
+        {"page": 13, "venueIds": ["journals:nn"]},
+        {"page": 13, "venueIds": ["journals:kbs"]},
+        {"page": 13, "venueIds": ["journals:eswa"]},
+        {"page": 13, "venueIds": ["journals:prl"]},
+        {"page": 13, "venueIds": ["journals:jair"]},
+        {"page": 13, "venueIds": ["journals:cviu"]},
+        {"page": 13, "venueIds": ["journals:eaai"]},
+        {"page": 13, "venueIds": ["journals:ijns"]},
+        {"page": 13, "venueIds": ["journals:ijon"]},
+        {"page": 13, "venueIds": ["journals:ec"]},
+        {"page": 13, "venueIds": ["journals:coling"]},
+        {"page": 13, "venueIds": ["journals:ml"]},
+        {"page": 13, "venueIds": ["journals:artmed"]},
+        {"page": 13, "venueIds": ["journals:ivc"]},
+        {"page": 13, "venueIds": ["journals:csl"]},
+        {"page": 13, "venueIds": ["journals:jar"]},
+        {"page": 13, "venueIds": ["journals:ijar"]},
+        {"page": 13, "venueIds": ["journals:aamas"]},
+        {"page": 13, "venueIds": ["journals:ijis"]},
+        {"page": 13, "venueIds": ["journals:tciaig"]},
+        {"page": 13, "venueIds": ["ccf:journalofspeechlanguageandhearingresearch"]},
+        {"page": 13, "venueIds": ["journals:neco"]},
+        {"page": 13, "venueIds": ["journals:apin"]},
+        {"page": 13, "venueIds": ["journals:tacl"]},
+        {"page": 13, "venueIds": ["tsinghua:zhineng-xitong-xuebao"]},
+        {"page": 13, "venueIds": ["tsinghua:zhongwen-xinxi-xuebao"]}
+      ]
+    },
+    {
+      "area": "Computer Graphics and Multimedia",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 13, "venueIds": ["conf:siggraph"]},
+        {"page": 14, "venueIds": ["conf:visualization"]},
+        {"page": 14, "venueIds": ["conf:mm"]},
+        {"page": 14, "venueIds": ["conf:vr"]}
+      ]
+    },
+    {
+      "area": "Computer Graphics and Multimedia",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 14, "venueIds": ["conf:sma"]},
+        {"page": 14, "venueIds": ["conf:rt"]},
+        {"page": 14, "venueIds": ["conf:ismar"]},
+        {"page": 14, "venueIds": ["conf:eurographics"]},
+        {"page": 14, "venueIds": ["conf:sgp"]},
+        {"page": 14, "venueIds": ["conf:sca"]},
+        {"page": 14, "venueIds": ["conf:vissym"]},
+        {"page": 14, "venueIds": ["conf:icassp"]},
+        {"page": 14, "venueIds": ["conf:mir"]},
+        {"page": 14, "venueIds": ["conf:icip"]},
+        {"page": 14, "venueIds": ["conf:si3d"]},
+        {"page": 14, "venueIds": ["conf:apvis"]},
+        {"page": 14, "venueIds": ["conf:pg"]},
+        {"page": 14, "venueIds": ["conf:dcc"]}
+      ]
+    },
+    {
+      "area": "Computer Graphics and Multimedia",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 14, "venueIds": ["journals:tip"]},
+        {"page": 14, "venueIds": ["journals:tog"]},
+        {"page": 14, "venueIds": ["journals:tmm"]},
+        {"page": 14, "venueIds": ["journals:tvcg"]},
+        {"page": 14, "venueIds": ["journals:cad"]}
+      ]
+    },
+    {
+      "area": "Computer Graphics and Multimedia",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 14, "venueIds": ["journals:sigpro"]},
+        {"page": 14, "venueIds": ["journals:tcsv"]},
+        {"page": 14, "venueIds": ["journals:siamis"]},
+        {"page": 14, "venueIds": ["journals:cg"]},
+        {"page": 14, "venueIds": ["journals:spl"]},
+        {"page": 15, "venueIds": ["journals:cgf"]},
+        {"page": 15, "venueIds": ["journals:speech"]},
+        {"page": 15, "venueIds": ["journals:cagd"]},
+        {"page": 15, "venueIds": ["tsinghua:jisuanji-fuzhu-sheji-yu-tuxingxue-xuebao"]},
+        {"page": 15, "venueIds": ["tsinghua:zhongguo-tuxiang-tuxing-xuebao"]},
+        {"page": 15, "venueIds": ["tsinghua:tuxue-xuebao"]}
+      ]
+    },
+    {
+      "area": "Human-Computer Interaction and Pervasive Computing",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 15, "venueIds": ["conf:cscw"]},
+        {"page": 15, "venueIds": ["conf:huc"]},
+        {"page": 15, "venueIds": ["conf:uist"]},
+        {"page": 15, "venueIds": ["conf:chi"]}
+      ]
+    },
+    {
+      "area": "Human-Computer Interaction and Pervasive Computing",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 15, "venueIds": ["conf:percom"]},
+        {"page": 15, "venueIds": ["conf:iui"]},
+        {"page": 15, "venueIds": ["conf:mhci"]},
+        {"page": 15, "venueIds": ["conf:ACMdis"]},
+        {"page": 15, "venueIds": ["conf:icmi"]}
+      ]
+    },
+    {
+      "area": "Human-Computer Interaction and Pervasive Computing",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 15, "venueIds": ["journals:ijmms"]},
+        {"page": 15, "venueIds": ["journals:tochi"]}
+      ]
+    },
+    {
+      "area": "Human-Computer Interaction and Pervasive Computing",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 15, "venueIds": ["journals:umuai"]},
+        {"page": 15, "venueIds": ["journals:thms"]},
+        {"page": 15, "venueIds": ["journals:hhci"]},
+        {"page": 15, "venueIds": ["journals:percom"]},
+        {"page": 16, "venueIds": ["journals:ijhci"]},
+        {"page": 16, "venueIds": ["journals:behaviourIT"]},
+        {"page": 16, "venueIds": ["journals:cscw"]},
+        {"page": 16, "venueIds": ["journals:iwc"]}
+      ]
+    },
+    {
+      "area": "Interdisciplinary",
+      "type": "conference",
+      "grade": "A",
+      "rows": [
+        {"page": 16, "venueIds": ["conf:recomb"]},
+        {"page": 16, "venueIds": ["conf:ismb"]},
+        {"page": 16, "venueIds": ["conf:www"]},
+        {"page": 16, "venueIds": ["conf:sigecom"]}
+      ]
+    },
+    {
+      "area": "Interdisciplinary",
+      "type": "conference",
+      "grade": "B",
+      "rows": [
+        {"page": 16, "venueIds": ["conf:hybrid"]},
+        {"page": 16, "venueIds": ["conf:miccai"]},
+        {"page": 16, "venueIds": ["conf:bpm"]}
+      ]
+    },
+    {
+      "area": "Interdisciplinary",
+      "type": "journal",
+      "grade": "A",
+      "rows": [
+        {"page": 16, "venueIds": ["journals:jacm"]},
+        {"page": 16, "venueIds": ["journals:pieee"]},
+        {"page": 16, "venueIds": ["tsinghua:science-china"]},
+        {"page": 16, "venueIds": ["tsinghua:zhongguo-kexue"]}
+      ]
+    },
+    {
+      "area": "Interdisciplinary",
+      "type": "journal",
+      "grade": "B",
+      "rows": [
+        {"page": 16, "venueIds": ["journals:tmi"]},
+        {"page": 16, "venueIds": ["journals:bib"]},
+        {"page": 16, "venueIds": ["journals:tits"]},
+        {"page": 16, "venueIds": ["journals:tgrs"]},
+        {"page": 16, "venueIds": ["journals:tase"]},
+        {"page": 16, "venueIds": ["journals:bioinformatics"]},
+        {"page": 17, "venueIds": ["journals:jamia"]},
+        {"page": 17, "venueIds": ["journals:titb"]},
+        {"page": 17, "venueIds": ["journals:tbd"]},
+        {"page": 17, "venueIds": ["journals:bmcbi"]},
+        {"page": 17, "venueIds": ["journals:lgrs"]},
+        {"page": 17, "venueIds": ["journals:tcbb"]},
+        {"page": 17, "venueIds": ["journals:jcst"]},
+        {"page": 17, "venueIds": ["tsinghua:tsinghua-science-and-technology"]},
+        {"page": 17, "venueIds": ["tsinghua:jisuanji-xuebao"]},
+        {"page": 17, "venueIds": ["tsinghua:jisuanji-yanjiu-yu-fazhan"]},
+        {"page": 17, "venueIds": ["tsinghua:dianzi-xuebao"]},
+        {"page": 17, "venueIds": ["tsinghua:zidonghua-xuebao"]},
+        {"page": 17, "venueIds": ["tsinghua:xitong-fangzhen-xuebao"]},
+        {"page": 17, "venueIds": ["tsinghua:qinghua-daxue-xuebao-ziran-kexue"]}
+      ]
+    }
+  ]
+}

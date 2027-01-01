@@ -1,6 +1,6 @@
 import { getDefaultCatalog } from "venue-rank"
 import type { AssessmentResult, Venue, SearchOptions } from "venue-rank"
-import { assessmentLabel, renderShell } from "./shell"
+import { assessmentLabel, assessmentReference, renderShell } from "./shell"
 import { siteUrl, venuePath } from "./paths"
 import brandMark from "./brand-mark.svg?raw"
 import "./style.css"
@@ -115,18 +115,25 @@ function openVenue(id: string): void {
   content.replaceChildren()
   const title = element("h2", "detail-title", venue.acronym || venue.name)
   title.id = "detail-title"
-  content.append(title, element("p", "detail-name", venue.name), element("p", "detail-type", venue.type === "conference" ? "This venue is a conference." : "This venue is a journal."))
+  content.append(title)
+  if (venue.acronym) content.append(element("p", "detail-name", venue.name))
+  content.append(element("p", "detail-type", venue.type === "conference" ? "This venue is a conference." : "This venue is a journal."))
   if (venue.aliases.length) content.append(element("p", "alias-line", `Also known as ${venue.aliases.join(", ")}.`))
   const assessments = catalog.getAssessments(id)
   for (const result of assessments) {
     const section = element("section", "assessment-detail")
     const heading = element("div", "assessment-heading")
     heading.append(element("h3", "", `${result.source.name} · ${result.source.edition}`), gradeBadge(result))
-    section.append(heading, externalLink("View source", result.assessments[0]?.url ?? result.source.publisherUrl))
+    section.append(heading)
+    if (!result.assessments.length) section.append(externalLink("View source", result.source.publisherUrl))
     const context = element("details", "source-context")
     context.append(element("summary", "", "Source information"), element("p", "", result.source.note))
-    for (const assessment of result.assessments) {
-      if (assessment.area) context.append(element("p", "area-line", `Field of research: ${assessment.area}.`))
+    for (const [index, assessment] of result.assessments.entries()) {
+      const multiple = result.assessments.length > 1
+      const label = multiple ? `View source (${assessment.area ?? index + 1})` : "View source"
+      section.append(externalLink(label, assessment.url))
+      if (assessment.note) section.append(element("p", "", assessment.note))
+      if (assessment.area && !multiple) context.append(element("p", "area-line", `Field of research: ${assessment.area}.`))
     }
     section.append(context)
     content.append(section)
@@ -136,7 +143,8 @@ function openVenue(id: string): void {
   const feedback = element("p", "copy-feedback")
   feedback.setAttribute("role", "status")
   copy.addEventListener("click", async () => {
-    const text = `${venue.acronym || venue.name} — ${venue.name}\n` + assessments.map(r => `${r.source.name} (${r.source.edition}): ${assessmentLabel(r)}\n${r.assessments[0]?.url ?? r.source.publisherUrl}`).join("\n") + `\nDataset: ${dataset.version}\nPermanent link: ${siteUrl + venuePath(id)}`
+    const name = venue.acronym ? `${venue.acronym} (${venue.name})` : venue.name
+    const text = [name, ...assessments.map(assessmentReference), `Dataset: ${dataset.version}`, `Permanent link: ${siteUrl + venuePath(id)}`].join("\n")
     try { await navigator.clipboard.writeText(text); feedback.textContent = "The reference was copied." }
     catch { feedback.textContent = "Copying is unavailable here. You can select and copy the details above." }
   })
@@ -172,7 +180,8 @@ for (const source of dataset.sources) {
   sourceFilter.add(new Option(`${source.name} · ${source.edition}`, source.id))
   const section = element("section", "assessment-detail")
   const count = dataset.assessments.filter(a => a.sourceId === source.id).length
-  section.append(element("h3", "", `${source.name} · ${source.edition}`), element("p", "", source.note), element("p", "source-meta", `${count.toLocaleString()} assessments are included. This snapshot was retrieved on ${source.retrievedAt}.`), externalLink("Original publisher ↗", source.publisherUrl), document.createTextNode(" "), externalLink("Snapshot provenance ↗", source.dataUrl))
+  section.append(element("h3", "", `${source.name} · ${source.edition}`), element("p", "", source.note), element("p", "source-meta", `${count.toLocaleString()} assessments are included. This snapshot was retrieved on ${source.retrievedAt}.`), externalLink("Original publisher ↗", source.publisherUrl))
+  if (source.dataUrl !== source.publisherUrl) section.append(document.createTextNode(" "), externalLink("Snapshot provenance ↗", source.dataUrl))
   select("source-information").append(section)
 }
 select("about-version").textContent = `This edition uses dataset ${dataset.version}.`

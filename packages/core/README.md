@@ -1,6 +1,6 @@
 # Venue Rank
 
-Venue Rank provides local fuzzy search for computer science conferences and journals, with versioned CCF and CORE / ICORE metadata. It has no UI dependency and makes no runtime network requests.
+Venue Rank provides local fuzzy search for computer science conferences and journals with versioned CCF, CORE / ICORE and Tsinghua TH-CPL metadata. It has no UI dependency and makes no runtime network requests.
 
 The package source, tests, and bundled dataset are available in [packages/core in the public Venue Rank repository](https://github.com/ViGeng/venue-rank/tree/main/packages/core). The [project repository](https://github.com/ViGeng/venue-rank) also contains the website and data import records.
 
@@ -8,12 +8,15 @@ The package source, tests, and bundled dataset are available in [packages/core i
 import { searchVenues, getVenue, getAssessments } from "venue-rank"
 
 const candidates = searchVenues("sigcom", { limit: 10 })
+const tsinghua = searchVenues("SIGCOMM", { sourceId: "tsinghua-2019", value: "A" })
 const venue = getVenue("conf:sigcomm")
 const assessments = getAssessments("conf:sigcomm")
-console.log(candidates, venue, assessments)
+console.log(candidates, tsinghua, venue, assessments)
 ```
 
 You can pass type, sourceId, and value filters to searchVenues. A value filter requires a sourceId because different grading schemes are independent. Search candidates include a match category and a relevance score, where a smaller score ranks earlier.
+
+The [TH-CPL 2019 list](https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf) uses A and B for both conferences and journals. Each assessment links to its PDF page. A venue can have several assessments from the same source if it appears in multiple research areas.
 
 ```ts
 import { bundledDataset, createCatalog } from "venue-rank"

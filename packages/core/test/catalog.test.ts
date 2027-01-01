@@ -96,6 +96,55 @@ describe("source semantics", () => {
   })
 })
 
+describe("Tsinghua TH-CPL 2019", () => {
+  const sourceId = "tsinghua-2019"
+  const pdf = "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf"
+  const result = (id: string) => getAssessments(id).find(r => r.source.id === sourceId)
+
+  it("preserves the source scale, ten research areas and page references", () => {
+    expect(bundledDataset.sources.find(s => s.id === sourceId)).toMatchObject({
+      name: "Tsinghua", edition: "2019", kind: "grade", labels: ["A", "B"],
+      appliesTo: ["conference", "journal"], coverage: "partial", dataUrl: pdf,
+    })
+    const records = bundledDataset.assessments.filter(a => a.sourceId === sourceId)
+    expect(records).toHaveLength(408)
+    expect(new Set(records.map(a => a.area)).size).toBe(10)
+    expect(new Set(records.map(a => a.url))).toEqual(new Set(Array.from({ length: 17 }, (_, i) => `${pdf}#page=${i + 1}`)))
+    expect(result("conf:sigcomm")?.assessments).toMatchObject([{ value: "A", area: "Computer Networks", url: pdf + "#page=3" }])
+    expect(result("conf:icws")?.assessments[0]?.note).toContain("research track")
+    expect(result("conf:uss/hotsec")?.status).toBe("unknown")
+  })
+
+  it("filters by grade and type without conflating identical acronyms", () => {
+    expect(searchVenues("ASE", { sourceId, value: "A", type: "conference" })[0]?.venue.id).toBe("conf:kbse")
+    expect(searchVenues("ASE", { sourceId, value: "B", type: "journal" })[0]?.venue.id).toBe("journals:ase")
+    expect(result("conf:fse")?.assessments[0]?.value).toBe("B")
+    expect(result("conf:sigsoft")?.assessments[0]?.value).toBe("A")
+    expect(result("conf:iswc")?.status).toBe("unknown")
+    expect(result("conf:semweb")?.assessments[0]?.value).toBe("B")
+  })
+
+  it("keeps paired conferences searchable and counts a journal in two fields only once", () => {
+    for (const id of ["conf:cade", "conf:ijcar", "conf:swat", "conf:wads"]) {
+      expect(result(id)?.assessments).toMatchObject([{ value: "B", area: "Theoretical Computer Science" }])
+    }
+    expect(result("journals:ijis")?.assessments).toMatchObject([
+      { value: "B", area: "Database and Data Mining", url: pdf + "#page=11" },
+      { value: "B", area: "Artificial Intelligence and Pattern Recognition", url: pdf + "#page=13" },
+    ])
+    expect(searchVenues("", { sourceId, limit: 500 })).toHaveLength(407)
+  })
+
+  it("finds new journals by Chinese title and English alias without transferring grades to other lists", () => {
+    for (const query of ["计算机学报", "Chinese Journal of Computers"]) {
+      const [match] = searchVenues(query, { sourceId, type: "journal", value: "B" })
+      expect(match).toMatchObject({ match: "exact", venue: { id: "tsinghua:jisuanji-xuebao" } })
+    }
+    expect(getAssessments("tsinghua:jisuanji-xuebao").find(r => r.source.id === "ccf-2026")?.status).toBe("unknown")
+    expect(result("journals:chinaf")?.status).toBe("unknown")
+  })
+})
+
 describe("metadata validation", () => {
   it("validates the complete bundled metadata without network access", () => {
     expect(() => validateDataset(bundledDataset)).not.toThrow()

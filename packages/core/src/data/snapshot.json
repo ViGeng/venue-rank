@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.10",
+  "version": "2027.01.01",
   "venues": [
     {
       "id": "ccf:acmjournalonautonomoustransportationsystems",
@@ -112,8 +112,10 @@
       "acronym": "SSE",
       "type": "conference",
       "aliases": [
+        "IEEE International Conference on Services Computing",
         "IEEE International Conference on Software Services Engineering (previously IEEE International Conference on Services Computing SCC)",
-        "IEEE SSE"
+        "IEEE SSE",
+        "SCC"
       ],
       "dblp": "https://dblp.org/db/conf/IEEEscc/"
     },
@@ -210,6 +212,16 @@
       "type": "conference",
       "aliases": [],
       "dblp": "https://dblp.uni-trier.de/db/conf/acl-alta"
+    },
+    {
+      "id": "conf:acmicn",
+      "name": "ACM Conference on Information Centric Networking",
+      "acronym": "ICN",
+      "type": "conference",
+      "aliases": [
+        "ACM ICN"
+      ],
+      "dblp": "https://dblp.org/db/conf/acmicn/"
     },
     {
       "id": "conf:acmidc",
@@ -2397,7 +2409,9 @@
       "name": "Annual Conference of the European Association for Computer Graphics",
       "acronym": "Eurographics",
       "type": "conference",
-      "aliases": [],
+      "aliases": [
+        "EG"
+      ],
       "dblp": "https://dblp.org/db/conf/eurographics/"
     },
     {
@@ -3220,7 +3234,9 @@
       "name": "International Joint Conference on Biometrics",
       "acronym": "IJCB",
       "type": "conference",
-      "aliases": [],
+      "aliases": [
+        "ICB"
+      ],
       "dblp": "https://dblp.org/db/conf/icb/"
     },
     {
@@ -4192,7 +4208,10 @@
       "name": "Innovations in Theoretical Computer Science",
       "acronym": "ITCS",
       "type": "conference",
-      "aliases": [],
+      "aliases": [
+        "ITCS/ICS",
+        "Innovations in Computer Science"
+      ],
       "dblp": "https://dblp.uni-trier.de/db/conf/innovations"
     },
     {
@@ -4598,6 +4617,14 @@
       "type": "conference",
       "aliases": [],
       "dblp": "https://dblp.uni-trier.de/db/conf/issac"
+    },
+    {
+      "id": "conf:isscc",
+      "name": "International Solid-State Circuits Conference",
+      "acronym": "ISSCC",
+      "type": "conference",
+      "aliases": [],
+      "dblp": "https://dblp.org/db/conf/isscc/"
     },
     {
       "id": "conf:issre",
@@ -6172,6 +6199,14 @@
       "dblp": "https://dblp.uni-trier.de/db/conf/rsp"
     },
     {
+      "id": "conf:rss",
+      "name": "Robotics: Science and Systems",
+      "acronym": "RSS",
+      "type": "conference",
+      "aliases": [],
+      "dblp": "https://dblp.org/db/conf/rss/"
+    },
+    {
       "id": "conf:rt",
       "name": "Eurographics Symposium on Rendering",
       "acronym": "EGSR",
@@ -6520,8 +6555,10 @@
       "acronym": "I3D",
       "type": "conference",
       "aliases": [
+        "ACM Symposium on Interactive 3D Graphics",
         "ACM-SIGRAPH Interactive 3D Graphics and Games",
-        "I3DG"
+        "I3DG",
+        "SI3D"
       ],
       "dblp": "https://dblp.org/db/conf/si3d/"
     },
@@ -6611,6 +6648,7 @@
       "acronym": "SIGMOD",
       "type": "conference",
       "aliases": [
+        "ACM Conference on Management of Data",
         "ACM Special Interest Group on Management of Data Conference"
       ],
       "dblp": "https://dblp.org/db/conf/sigmod/"
@@ -6622,7 +6660,8 @@
       "type": "conference",
       "aliases": [
         "ACM International Conference on the Foundations of Software Engineering (was ESEC/FSE, changed 2024; duplicate previously listed as ESEC, removed from DB)",
-        "ESEC/FSE"
+        "ESEC/FSE",
+        "FSE/ESEC"
       ],
       "dblp": "https://dblp.org/db/conf/sigsoft/"
     },
@@ -6925,6 +6964,16 @@
       "type": "conference",
       "aliases": [],
       "dblp": "https://dblp.uni-trier.de/db/conf/supercomputer"
+    },
+    {
+      "id": "conf:swat",
+      "name": "Scandinavian Symposium on Algorithm Theory",
+      "acronym": "SWAT",
+      "type": "conference",
+      "aliases": [
+        "Scandinavian Workshop on Algorithm Theory"
+      ],
+      "dblp": "https://dblp.org/db/conf/swat/"
     },
     {
       "id": "conf:synasc",
@@ -8938,7 +8987,9 @@
       "name": "Computers & Graphics",
       "acronym": "C&G",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "CG"
+      ],
       "dblp": "https://dblp.org/db/journals/cg/"
     },
     {
@@ -8988,6 +9039,14 @@
       "type": "journal",
       "aliases": [],
       "dblp": "https://dblp.org/db/journals/clsr/"
+    },
+    {
+      "id": "journals:cluster",
+      "name": "Cluster Computing",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [],
+      "dblp": "https://dblp.org/db/journals/cluster/"
     },
     {
       "id": "journals:cn",
@@ -9058,7 +9117,9 @@
       "name": "Computer Speech & Language",
       "acronym": "",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "Computer Speech and Language"
+      ],
       "dblp": "https://dblp.org/db/journals/csl/"
     },
     {
@@ -9228,7 +9289,9 @@
       "name": "Expert Systems with Applications",
       "acronym": "ESWA",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "Expert Syst. Appl."
+      ],
       "dblp": "https://dblp.org/db/journals/eswa/"
     },
     {
@@ -9871,7 +9934,9 @@
       "name": "Journal of Strategic Information Systems",
       "acronym": "JSIS",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "J. Strategic Inf. Sys."
+      ],
       "dblp": "https://dblp.org/db/journals/jsis/"
     },
     {
@@ -9943,7 +10008,9 @@
       "name": "IEEE Geoscience and Remote Sensing Letters",
       "acronym": "",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "GRSL"
+      ],
       "dblp": "https://dblp.org/db/journals/lgrs/"
     },
     {
@@ -10127,7 +10194,9 @@
       "name": "Parallel Computing",
       "acronym": "",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "PARCO"
+      ],
       "dblp": "https://dblp.org/db/journals/pc/"
     },
     {
@@ -10319,7 +10388,9 @@
       "name": "Speech Communication",
       "acronym": "SPEECH",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "Speech Com"
+      ],
       "dblp": "https://dblp.org/db/journals/speech/"
     },
     {
@@ -10385,6 +10456,14 @@
       "type": "journal",
       "aliases": [],
       "dblp": "https://dblp.org/db/journals/taco/"
+    },
+    {
+      "id": "journals:taes",
+      "name": "IEEE Transactions on Aerospace and Electronic Systems",
+      "acronym": "TAES",
+      "type": "journal",
+      "aliases": [],
+      "dblp": "https://dblp.org/db/journals/taes/"
     },
     {
       "id": "journals:taffco",
@@ -10815,7 +10894,9 @@
       "name": "ACM Transactions on Multimedia Computing, Communications and Applications",
       "acronym": "TOMM",
       "type": "journal",
-      "aliases": [],
+      "aliases": [
+        "TOMCCAP"
+      ],
       "dblp": "https://dblp.org/db/journals/tomccap/"
     },
     {
@@ -10971,6 +11052,14 @@
       "dblp": "https://dblp.org/db/journals/tvlsi/"
     },
     {
+      "id": "journals:tvt",
+      "name": "IEEE Transactions on Vehicular Technology",
+      "acronym": "TVT",
+      "type": "journal",
+      "aliases": [],
+      "dblp": "https://dblp.org/db/journals/tvt/"
+    },
+    {
       "id": "journals:twc",
       "name": "IEEE Transactions on Wireless Communications",
       "acronym": "TWC",
@@ -11065,6 +11154,161 @@
       "type": "journal",
       "aliases": [],
       "dblp": "https://dblp.org/db/journals/www/"
+    },
+    {
+      "id": "tsinghua:dianzi-xuebao",
+      "name": "电子学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Acta Electronica Sinica"
+      ]
+    },
+    {
+      "id": "tsinghua:iedm",
+      "name": "IEEE International Electron Devices Meeting",
+      "acronym": "IEDM",
+      "type": "conference",
+      "aliases": []
+    },
+    {
+      "id": "tsinghua:jisuanji-fuzhu-sheji-yu-tuxingxue-xuebao",
+      "name": "计算机辅助设计与图形学学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Computer-Aided Design & Computer Graphics"
+      ]
+    },
+    {
+      "id": "tsinghua:jisuanji-xuebao",
+      "name": "计算机学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Chinese Journal of Computers"
+      ]
+    },
+    {
+      "id": "tsinghua:jisuanji-yanjiu-yu-fazhan",
+      "name": "计算机研究与发展",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Computer Research and Development"
+      ]
+    },
+    {
+      "id": "tsinghua:mima-xuebao",
+      "name": "密码学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Cryptologic Research"
+      ]
+    },
+    {
+      "id": "tsinghua:qinghua-daxue-xuebao-ziran-kexue",
+      "name": "清华大学学报（自然科学版）",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Tsinghua University (Science and Technology)"
+      ]
+    },
+    {
+      "id": "tsinghua:ruanjian-xuebao",
+      "name": "软件学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Software"
+      ]
+    },
+    {
+      "id": "tsinghua:science-china",
+      "name": "Science China",
+      "acronym": "",
+      "type": "journal",
+      "aliases": []
+    },
+    {
+      "id": "tsinghua:tongxin-xuebao",
+      "name": "通信学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal on Communications"
+      ]
+    },
+    {
+      "id": "tsinghua:tsinghua-science-and-technology",
+      "name": "Tsinghua Science and Technology",
+      "acronym": "",
+      "type": "journal",
+      "aliases": []
+    },
+    {
+      "id": "tsinghua:tuxue-xuebao",
+      "name": "图学学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Graphics"
+      ]
+    },
+    {
+      "id": "tsinghua:xitong-fangzhen-xuebao",
+      "name": "系统仿真学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of System Simulation"
+      ]
+    },
+    {
+      "id": "tsinghua:zhineng-xitong-xuebao",
+      "name": "智能系统学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "CAAI Transactions on Intelligent Systems"
+      ]
+    },
+    {
+      "id": "tsinghua:zhongguo-kexue",
+      "name": "中国科学",
+      "acronym": "",
+      "type": "journal",
+      "aliases": []
+    },
+    {
+      "id": "tsinghua:zhongguo-tuxiang-tuxing-xuebao",
+      "name": "中国图像图形学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Image and Graphics",
+        "中国图象图形学报"
+      ]
+    },
+    {
+      "id": "tsinghua:zhongwen-xinxi-xuebao",
+      "name": "中文信息学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Journal of Chinese Information Processing"
+      ]
+    },
+    {
+      "id": "tsinghua:zidonghua-xuebao",
+      "name": "自动化学报",
+      "acronym": "",
+      "type": "journal",
+      "aliases": [
+        "Acta Automatica Sinica"
+      ]
     }
   ],
   "sources": [
@@ -11165,6 +11409,26 @@
       "dataUrl": "https://portal.core.edu.au/conf-ranks/?search=&by=all&source=ICORE2026&sort=atitle&page=1",
       "retrievedAt": "2026-11-10",
       "note": "The official ICORE2026 portal snapshot includes all 987 records. Identities are joined only by exact DBLP references or exact titles. Unresolved associations remain separate, so missing assessments are not verified. Original labels such as Unranked are retained."
+    },
+    {
+      "id": "tsinghua-2019",
+      "name": "Tsinghua",
+      "edition": "2019",
+      "kind": "grade",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "appliesTo": [
+        "conference",
+        "journal"
+      ],
+      "coverage": "partial",
+      "publisherUrl": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+      "dataUrl": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf",
+      "retrievedAt": "2027-01-01",
+      "revision": "3b8444155569493343c6303e56434c195b40cb60d08b1faf5986b33537b11f2b",
+      "note": "Tsinghua University’s Computer Science Degree Evaluation Subcommittee approved TH-CPL on 2019-08-13. The list gives conferences and journals A or B in ten research areas. Each assessment links to its page in the original PDF. Missing associations are not verified."
     }
   ],
   "assessments": [
@@ -11199,6 +11463,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "ccf:journalofspeechlanguageandhearingresearch",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "ccf:journaloftheacousticalsocietyofamerica",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -11231,6 +11502,13 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:ACMdis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:IEEEares",
       "sourceId": "icore-2026",
       "value": "B",
@@ -11249,6 +11527,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/631/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:IEEEcloud",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:IEEEicci",
@@ -11271,6 +11556,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:IEEEpact",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:IEEEscc",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -11282,6 +11574,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/674/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:IEEEscc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:RelMiCS",
@@ -11302,6 +11601,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1629/",
       "area": "4602"
+    },
+    {
+      "venueId": "conf:aaai",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:aaim",
@@ -11378,11 +11684,25 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:acl",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:acl-alta",
       "sourceId": "icore-2026",
       "value": "Australasian C",
       "url": "https://portal.core.edu.au/conf-ranks/1966/",
       "area": "4602"
+    },
+    {
+      "venueId": "conf:acmicn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:acmidc",
@@ -11417,6 +11737,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:acns",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:acsac",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -11428,6 +11755,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/117/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:acsac",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:acssc",
@@ -11553,6 +11887,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "conf:aips",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:aist",
       "sourceId": "icore-2026",
       "value": "National: Russia",
@@ -11571,6 +11912,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/913/",
       "area": "4611"
+    },
+    {
+      "venueId": "conf:aistats",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:alenex",
@@ -11600,6 +11948,13 @@
       "area": "4611"
     },
     {
+      "venueId": "conf:alt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:amia",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -11624,6 +11979,13 @@
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:ancs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:ant",
@@ -11738,6 +12100,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "conf:apvis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:apweb",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -11784,6 +12153,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:asiaccs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:asiacrypt",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -11795,6 +12171,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1243/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:asiacrypt",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:aspdac",
@@ -11810,6 +12193,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:aspdac",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:asplos",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -11821,6 +12211,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/147/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:asplos",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:asru",
@@ -11876,6 +12273,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:atal",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:atc",
       "sourceId": "icore-2026",
       "value": "C",
@@ -11914,6 +12318,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1357/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:atva",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:auisc",
@@ -12023,11 +12434,25 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:bmvc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:bpm",
       "sourceId": "icore-2026",
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/878/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:bpm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "conf:broadnets",
@@ -12070,6 +12495,14 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:cade",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science",
+      "note": "TH-CPL lists CADE and IJCAR together."
+    },
+    {
       "venueId": "conf:cadgraphics",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -12101,6 +12534,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/891/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:caise",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:calco",
@@ -12171,6 +12611,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:cav",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:cbmi",
       "sourceId": "icore-2026",
       "value": "C",
@@ -12211,6 +12658,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:ccgrid",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:ccnc",
       "sourceId": "icore-2026",
       "value": "B",
@@ -12229,6 +12683,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/12/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:ccs",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:cdmake",
@@ -12290,6 +12751,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:cgo",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:ches",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -12303,6 +12771,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:ches",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:chi",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -12314,6 +12789,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1053/",
       "area": "4608"
+    },
+    {
+      "venueId": "conf:chi",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
     },
     {
       "venueId": "conf:chiir",
@@ -12378,6 +12860,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:cidr",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:cie",
       "sourceId": "icore-2026",
       "value": "C",
@@ -12410,6 +12899,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/25/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:cikm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "conf:cis",
@@ -12480,6 +12976,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "conf:cloud",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:cloudcom",
       "sourceId": "icore-2026",
       "value": "C",
@@ -12500,11 +13003,25 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:cluster",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:cnsm",
       "sourceId": "icore-2026",
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/813/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:cnsm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:coco",
@@ -12518,6 +13035,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/602/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:coco",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:cocoa",
@@ -12557,6 +13081,13 @@
       "value": "Journal Published",
       "url": "https://portal.core.edu.au/conf-ranks/1422/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:codes",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:codit",
@@ -12619,6 +13150,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:coling",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:colt",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -12630,6 +13168,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/124/",
       "area": "4611"
+    },
+    {
+      "venueId": "conf:colt",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:comad",
@@ -12657,6 +13202,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/60/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:compgeom",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:complexis",
@@ -12699,6 +13251,13 @@
       "area": "4613"
     },
     {
+      "venueId": "conf:concur",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:conext",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -12710,6 +13269,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/24/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:conext",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:conll",
@@ -12771,6 +13337,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:cp",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:cpaior",
       "sourceId": "icore-2026",
       "value": "B",
@@ -12819,6 +13392,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:crypto",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:cscloud",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -12836,6 +13416,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/13/",
       "area": "4608"
+    },
+    {
+      "venueId": "conf:cscw",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
     },
     {
       "venueId": "conf:cscwd",
@@ -12878,6 +13465,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:csfw",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:csl",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -12889,6 +13483,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1995/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:csl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:csr",
@@ -12911,6 +13512,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:ctrsa",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:cvm",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -12928,6 +13536,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/604/",
       "area": "4603"
+    },
+    {
+      "venueId": "conf:cvpr",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:cw",
@@ -12948,6 +13563,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1996/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:dac",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:dafx",
@@ -13004,6 +13626,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:dasfaa",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:data",
       "sourceId": "icore-2026",
       "value": "C",
@@ -13022,6 +13651,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/421/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:date",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:dawak",
@@ -13056,6 +13692,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/408/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:dcc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:dcoss",
@@ -13146,6 +13789,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:dimva",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:dis",
       "sourceId": "icore-2026",
       "value": "B",
@@ -13227,6 +13877,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:dsn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:dsrt",
       "sourceId": "icore-2026",
       "value": "C",
@@ -13275,6 +13932,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:ease",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:eatis",
       "sourceId": "icore-2026",
       "value": "C",
@@ -13308,6 +13972,13 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:eccv",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:ecir",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -13319,6 +13990,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/483/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:ecir",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "conf:ecmdafa",
@@ -13359,6 +14037,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/488/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:ecoop",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:ecrts",
@@ -13413,6 +14098,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/528/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:edbt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "conf:edcc",
@@ -13505,6 +14197,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:emnlp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:emo",
       "sourceId": "icore-2026",
       "value": "C",
@@ -13523,6 +14222,13 @@
       "value": "Journal Published",
       "url": "https://portal.core.edu.au/conf-ranks/16/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:emsoft",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:enase",
@@ -13579,6 +14285,13 @@
       "area": "4613"
     },
     {
+      "venueId": "conf:esa",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:esann",
       "sourceId": "icore-2026",
       "value": "B",
@@ -13597,6 +14310,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1376/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:esem",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:esop",
@@ -13619,6 +14339,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:esorics",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:esws",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -13636,6 +14363,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:etaps",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:etfa",
@@ -13692,6 +14426,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:eurocrypt",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:eurogp",
       "sourceId": "icore-2026",
       "value": "B",
@@ -13703,6 +14444,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:eurographics",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:euromicro",
@@ -13763,6 +14511,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/525/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:eurosys",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:eurovr",
@@ -13834,6 +14589,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:fast",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=1",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:faw",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -13858,6 +14620,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/533/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:fc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:fccm",
@@ -13921,6 +14690,13 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:fgr",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:fie",
       "sourceId": "icore-2026",
       "value": "C",
@@ -13955,6 +14731,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:fm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:fmcad",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -13966,6 +14749,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/2196/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:fmcad",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:fmics",
@@ -13993,6 +14783,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/745/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:focs",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:foga",
@@ -14033,6 +14830,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/2319/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:fpga",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:fpl",
@@ -14086,6 +14890,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1475/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:fse",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:fsttcs",
@@ -14142,6 +14953,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:gecco",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:gg",
       "sourceId": "icore-2026",
       "value": "B",
@@ -14173,6 +14991,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/2030/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:globecom",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:glvlsi",
@@ -14313,6 +15138,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:hotchips",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:hoti",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -14339,6 +15171,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:hotnets",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:hotos",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -14350,6 +15189,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1845/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:hotos",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:hotstorage",
@@ -14369,6 +15215,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1386/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:hpca",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:hpcasia",
@@ -14402,6 +15255,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/33/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:hpdc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:hpsr",
@@ -14438,10 +15298,24 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:huc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:hybrid",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:hybrid",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "conf:i-semantics",
@@ -14519,6 +15393,13 @@
       "area": "4613"
     },
     {
+      "venueId": "conf:icalp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:icalt",
       "sourceId": "icore-2026",
       "value": "B",
@@ -14566,6 +15447,13 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:icassp",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:icb",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -14579,6 +15467,13 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:icb",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:icbc2",
       "sourceId": "icore-2026",
       "value": "C",
@@ -14590,6 +15485,13 @@
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:icc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:iccS",
@@ -14610,6 +15512,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/783/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:iccad",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:iccbr",
@@ -14665,6 +15574,13 @@
       "area": "CSE"
     },
     {
+      "venueId": "conf:iccd",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:icchp",
       "sourceId": "icore-2026",
       "value": "C",
@@ -14706,6 +15622,13 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:iccv",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:iccvg",
       "sourceId": "icore-2026",
       "value": "National: Poland",
@@ -14724,6 +15647,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/2047/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:icdar",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:icdcit",
@@ -14753,6 +15683,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:icdcs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:icde",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -14764,6 +15701,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/986/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:icde",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "conf:icdf2c",
@@ -14785,6 +15729,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:icdm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:icdt",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -14796,6 +15747,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/989/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:icdt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "conf:iceccs",
@@ -14863,6 +15821,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1037/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:icfp",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:icgse",
@@ -14945,6 +15910,13 @@
       "area": "4603"
     },
     {
+      "venueId": "conf:icip",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:icisc",
       "sourceId": "icore-2026",
       "value": "National: Korea",
@@ -14993,6 +15965,13 @@
       "area": "4611"
     },
     {
+      "venueId": "conf:iclr",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:icmcs",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -15019,6 +15998,13 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:icmi",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:icml",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -15030,6 +16016,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1121/",
       "area": "4611"
+    },
+    {
+      "venueId": "conf:icml",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:icmla",
@@ -15071,6 +16064,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1147/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:icnp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:iconip",
@@ -15133,6 +16133,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:icpp",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:icpr",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -15144,6 +16151,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1169/",
       "area": "4603"
+    },
+    {
+      "venueId": "conf:icpr",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:icpram",
@@ -15166,6 +16180,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:icra",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:ics",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -15177,6 +16198,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/30/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:ics",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:icsa",
@@ -15197,6 +16225,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1209/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:icse",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:icse-chase",
@@ -15231,6 +16266,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/676/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:icsm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:icsoc",
@@ -15277,6 +16319,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1221/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:icst",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:ictac",
@@ -15357,6 +16406,14 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/678/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:icws",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering",
+      "note": "The TH-CPL grade applies only to the research track."
     },
     {
       "venueId": "conf:icwsm",
@@ -15487,6 +16544,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:ih",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:iics",
       "sourceId": "icore-2026",
       "value": "C",
@@ -15514,11 +16578,26 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:ijcai",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:ijcar",
       "sourceId": "icore-2026",
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1314/",
       "area": "4602"
+    },
+    {
+      "venueId": "conf:ijcar",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science",
+      "note": "TH-CPL lists CADE and IJCAR together."
     },
     {
       "venueId": "conf:ijcci",
@@ -15546,6 +16625,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/685/",
       "area": "4611"
+    },
+    {
+      "venueId": "conf:ijcnn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:ijcrs",
@@ -15588,6 +16674,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:im",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:ima",
       "sourceId": "icore-2026",
       "value": "C",
@@ -15606,6 +16699,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1551/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:imc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:indin",
@@ -15635,6 +16735,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:infocom",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:inista",
       "sourceId": "icore-2026",
       "value": "C",
@@ -15654,6 +16761,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/2176/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:innovations",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:inoc",
@@ -15776,10 +16890,24 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:ipps",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:ipsn",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:ipsn",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:iri",
@@ -15800,6 +16928,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/792/",
       "area": "4602"
+    },
+    {
+      "venueId": "conf:iros",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:is",
@@ -15862,6 +16997,13 @@
       "area": "CSE"
     },
     {
+      "venueId": "conf:isca",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=1",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:iscas",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -15873,6 +17015,13 @@
       "value": "C",
       "url": "https://portal.core.edu.au/conf-ranks/2317/",
       "area": "CSE"
+    },
+    {
+      "venueId": "conf:iscas",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:iscc",
@@ -15916,6 +17065,13 @@
       "area": "46"
     },
     {
+      "venueId": "conf:isit",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:isita",
       "sourceId": "icore-2026",
       "value": "C",
@@ -15943,6 +17099,13 @@
       "area": "CSE"
     },
     {
+      "venueId": "conf:islped",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:ism",
       "sourceId": "icore-2026",
       "value": "C",
@@ -15963,6 +17126,13 @@
       "area": "4607"
     },
     {
+      "venueId": "conf:ismar",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:ismb",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -15974,6 +17144,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/847/",
       "area": "4601"
+    },
+    {
+      "venueId": "conf:ismb",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "conf:ismis",
@@ -16037,10 +17214,24 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:ispass",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:ispd",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:ispd",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:ispdc",
@@ -16084,6 +17275,13 @@
       "area": "4613"
     },
     {
+      "venueId": "conf:isscc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:issre",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -16097,6 +17295,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:issre",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:issta",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -16108,6 +17313,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1412/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:issta",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:isvc",
@@ -16211,6 +17423,13 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:iui",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:iv",
       "sourceId": "icore-2026",
       "value": "C",
@@ -16308,6 +17527,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:iwpc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:iwpec",
       "sourceId": "icore-2026",
       "value": "B",
@@ -16326,6 +17552,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/717/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:iwqos",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:iwsec",
@@ -16376,6 +17609,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:kbse",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:kcap",
       "sourceId": "icore-2026",
       "value": "B",
@@ -16394,6 +17634,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/26/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:kdd",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "conf:kes",
@@ -16522,6 +17769,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/748/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:lics",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:lisa",
@@ -16691,6 +17945,13 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:mhci",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:miccai",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -16702,6 +17963,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1607/",
       "area": "4601"
+    },
+    {
+      "venueId": "conf:miccai",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "conf:micro",
@@ -16717,6 +17985,13 @@
       "area": "CSE"
     },
     {
+      "venueId": "conf:micro",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:middleware",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -16728,6 +18003,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/79/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:middleware",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:mig",
@@ -16748,6 +18030,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/44/",
       "area": "4603"
+    },
+    {
+      "venueId": "conf:mir",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:mis4tel",
@@ -16782,6 +18071,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/37/",
       "area": "4603"
+    },
+    {
+      "venueId": "conf:mm",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:mmar",
@@ -16844,6 +18140,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:mobicom",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:mobihoc",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -16855,6 +18158,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/58/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:mobihoc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:mobiquitous",
@@ -16883,6 +18193,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:mobisys",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:models",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -16894,6 +18211,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1244/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:models",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:modelsward",
@@ -16936,6 +18260,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:msr",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:mss",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -16947,6 +18278,13 @@
       "value": "National: USA",
       "url": "https://portal.core.edu.au/conf-ranks/608/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:mss",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:mswim",
@@ -16996,6 +18334,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:naacl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:nas",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -17028,6 +18373,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:ndss",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:nesy",
       "sourceId": "icore-2026",
       "value": "C",
@@ -17055,6 +18407,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:networking",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:nips",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -17066,6 +18425,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/98/",
       "area": "4611"
+    },
+    {
+      "venueId": "conf:nips",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:nldb",
@@ -17094,6 +18460,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:noms",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:nordichi",
       "sourceId": "icore-2026",
       "value": "Regional:Scandinavia",
@@ -17112,6 +18485,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1638/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:nossdav",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:npc",
@@ -17138,6 +18518,13 @@
       "value": "National: USA",
       "url": "https://portal.core.edu.au/conf-ranks/1789/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:nsdi",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:nspw",
@@ -17180,6 +18567,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:oopsla",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:opodis",
       "sourceId": "icore-2026",
       "value": "B",
@@ -17198,6 +18592,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1842/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:osdi",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:ozchi",
@@ -17281,6 +18682,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:pam",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:paste",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -17341,6 +18749,13 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:percom",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:performance",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -17352,6 +18767,13 @@
       "value": "Journal Published",
       "url": "https://portal.core.edu.au/conf-ranks/2116/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:performance",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:persuasive",
@@ -17367,6 +18789,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "conf:pet",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:pg",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -17378,6 +18807,13 @@
       "value": "Journal Published",
       "url": "https://portal.core.edu.au/conf-ranks/1660/",
       "area": "4607"
+    },
+    {
+      "venueId": "conf:pg",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:pimrc",
@@ -17407,6 +18843,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:pkc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:pldi",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -17418,6 +18861,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/84/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:pldi",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:podc",
@@ -17433,6 +18883,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:podc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:pods",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -17446,6 +18903,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:pods",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:popl",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -17457,6 +18921,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/82/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:popl",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:ppam",
@@ -17484,6 +18955,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1691/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:ppopp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:pppj",
@@ -17656,6 +19134,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:raid",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:ranlp",
       "sourceId": "icore-2026",
       "value": "National: bulgaria",
@@ -17690,6 +19175,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:re",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:recomb",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -17703,6 +19195,13 @@
       "area": "4601"
     },
     {
+      "venueId": "conf:recomb",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "conf:recsys",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -17714,6 +19213,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/28/",
       "area": "4605"
+    },
+    {
+      "venueId": "conf:recsys",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "conf:refsq",
@@ -17750,10 +19256,24 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:rss",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:rt",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:rt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:rta",
@@ -17773,6 +19293,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/725/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:rtas",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:rtcsa",
@@ -17800,6 +19327,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/1701/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:rtss",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:rulemlrr",
@@ -17862,6 +19396,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:sacrypt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:safecomp",
       "sourceId": "icore-2026",
       "value": "B",
@@ -17922,6 +19463,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:sat",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:sbac-pad",
       "sourceId": "icore-2026",
       "value": "C",
@@ -17942,6 +19490,13 @@
       "area": "CSE"
     },
     {
+      "venueId": "conf:sc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:sca",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -17953,6 +19508,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/42/",
       "area": "4607"
+    },
+    {
+      "venueId": "conf:sca",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:scam",
@@ -17995,6 +19557,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:sdm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:seams",
       "sourceId": "icore-2026",
       "value": "A",
@@ -18015,6 +19584,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:sec",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:secon",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -18026,6 +19602,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/610/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:secon",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:secrypt",
@@ -18081,6 +19664,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:semweb",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:sensys",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -18092,6 +19682,13 @@
       "value": "unranked: merged",
       "url": "https://portal.core.edu.au/conf-ranks/15/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:sensys",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:sera",
@@ -18147,6 +19744,13 @@
       "area": "4607"
     },
     {
+      "venueId": "conf:sgp",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:si3d",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -18160,6 +19764,13 @@
       "area": "4607"
     },
     {
+      "venueId": "conf:si3d",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:sigcomm",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18171,6 +19782,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/11/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:sigcomm",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "Computer Networks"
     },
     {
       "venueId": "conf:sigcse",
@@ -18194,6 +19812,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:sigecom",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "conf:siggraph",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18205,6 +19830,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/38/",
       "area": "4607"
+    },
+    {
+      "venueId": "conf:siggraph",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:siggrapha",
@@ -18227,6 +19859,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:sigir",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:sigite",
       "sourceId": "icore-2026",
       "value": "National: USA",
@@ -18247,6 +19886,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:sigmetrics",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:sigmod",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18260,6 +19906,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:sigmod",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:sigsoft",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18271,6 +19924,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/52/",
       "area": "4612"
+    },
+    {
+      "venueId": "conf:sigsoft",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:siguccs",
@@ -18334,6 +19994,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "conf:sma",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:smartcomp",
       "sourceId": "icore-2026",
       "value": "B",
@@ -18387,6 +20054,13 @@
       "area": "4613"
     },
     {
+      "venueId": "conf:soda",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:sofsem",
       "sourceId": "icore-2026",
       "value": "B",
@@ -18421,6 +20095,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:sosp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:soups",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -18432,6 +20113,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/2167/",
       "area": "4608"
+    },
+    {
+      "venueId": "conf:soups",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:sp",
@@ -18447,6 +20135,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:sp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:spaa",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -18458,6 +20153,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1790/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:spaa",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:spin",
@@ -18553,6 +20255,13 @@
       "area": "4613"
     },
     {
+      "venueId": "conf:stacs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "conf:stoc",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18564,6 +20273,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/65/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:stoc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "conf:stringology",
@@ -18578,6 +20294,14 @@
       "value": "National/Regional",
       "url": "https://portal.core.edu.au/conf-ranks/1340/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:swat",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science",
+      "note": "TH-CPL lists SWAT and WADS together."
     },
     {
       "venueId": "conf:synasc",
@@ -18674,6 +20398,13 @@
       "area": "4604"
     },
     {
+      "venueId": "conf:tcc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "conf:tei",
       "sourceId": "icore-2026",
       "value": "B",
@@ -18749,6 +20480,13 @@
       "area": "4602"
     },
     {
+      "venueId": "conf:uai",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "conf:uc",
       "sourceId": "icore-2026",
       "value": "C",
@@ -18789,6 +20527,13 @@
       "area": "4608"
     },
     {
+      "venueId": "conf:uist",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "conf:um",
       "sourceId": "icore-2026",
       "value": "A",
@@ -18809,6 +20554,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:usenix",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "conf:uss",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18820,6 +20572,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1841/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:uss",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:uss/hotsec",
@@ -18860,6 +20619,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/1262/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:vee",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=2",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "conf:vehits",
@@ -18903,6 +20669,13 @@
       "area": "4607"
     },
     {
+      "venueId": "conf:vissym",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "conf:visualization",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18914,6 +20687,13 @@
       "value": "A",
       "url": "https://portal.core.edu.au/conf-ranks/759/",
       "area": "4608"
+    },
+    {
+      "venueId": "conf:visualization",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:vizsec",
@@ -18943,6 +20723,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:vldb",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:vlsi",
       "sourceId": "icore-2026",
       "value": "C",
@@ -18970,6 +20757,13 @@
       "area": "4612"
     },
     {
+      "venueId": "conf:vmcai",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "conf:vr",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -18981,6 +20775,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/758/",
       "area": "4607"
+    },
+    {
+      "venueId": "conf:vr",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "conf:vrst",
@@ -19042,6 +20843,14 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/108/",
       "area": "4613"
+    },
+    {
+      "venueId": "conf:wads",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science",
+      "note": "TH-CPL lists SWAT and WADS together."
     },
     {
       "venueId": "conf:wafr",
@@ -19111,10 +20920,24 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:wcnc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:wcre",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "conf:wcre",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "conf:wdag",
@@ -19212,6 +21035,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:wiopt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:wisa",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -19249,6 +21079,13 @@
       "value": "B",
       "url": "https://portal.core.edu.au/conf-ranks/2313/",
       "area": "4604"
+    },
+    {
+      "venueId": "conf:wisec",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "conf:wistp",
@@ -19306,6 +21143,13 @@
       "area": "4606"
     },
     {
+      "venueId": "conf:wowmom",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "conf:wsc",
       "sourceId": "icore-2026",
       "value": "National/Regional",
@@ -19326,6 +21170,13 @@
       "area": "4605"
     },
     {
+      "venueId": "conf:wsdm",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "conf:www",
       "sourceId": "ccf-2026",
       "value": "A",
@@ -19337,6 +21188,13 @@
       "value": "A*",
       "url": "https://portal.core.edu.au/conf-ranks/1548/",
       "area": "4606"
+    },
+    {
+      "venueId": "conf:www",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "conf:xpu",
@@ -20430,6 +22288,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:aamas",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:acta",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -20442,10 +22307,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:adhoc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:aei",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:aei",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "journals:ai",
@@ -20454,10 +22333,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ai",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:algorithmica",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:algorithmica",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:alife",
@@ -20478,16 +22371,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:apin",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:artmed",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:artmed",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:ase",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:ase",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:bcra",
@@ -20502,10 +22416,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:behaviourIT",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "journals:bib",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:bib",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:bioinformatics",
@@ -20514,10 +22442,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:bioinformatics",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:bmcbi",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:bmcbi",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:cad",
@@ -20526,10 +22468,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:cad",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:cagd",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:cagd",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "journals:cas",
@@ -20542,6 +22498,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:cc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:ccfthpc",
@@ -20562,10 +22525,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:cg",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:cgf",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:cgf",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "journals:chinaf",
@@ -20598,10 +22575,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:cluster",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "journals:cn",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:cn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:coling",
@@ -20610,10 +22601,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:coling",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:comcom",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:comcom",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:comgeo",
@@ -20626,6 +22631,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:compsec",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "journals:concurrency",
@@ -20646,10 +22658,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:cscw",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "journals:csl",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:csl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:cvgip",
@@ -20662,6 +22688,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:cviu",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:cvm",
@@ -20694,6 +22727,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:datamine",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:dc",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -20724,6 +22764,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:dke",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:dpd",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -20742,16 +22789,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:eaai",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:ec",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ec",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:ejis",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:ejis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "journals:ejisec",
@@ -20772,10 +22840,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ese",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:eswa",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:eswa",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:et",
@@ -20790,6 +22872,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:fac",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:fcsc",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -20802,10 +22891,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:fgcs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:fmsd",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:fmsd",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:fss",
@@ -20826,16 +22929,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:geoinformatica",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:gis",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:gis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:grid",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:grid",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:hcc",
@@ -20856,16 +22980,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:hhci",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "journals:iam",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:iam",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:iandc",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:iandc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:ida",
@@ -20916,6 +23061,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ijar",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:ijcia",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -20934,6 +23086,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ijcv",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:ijdar",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -20946,6 +23105,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ijhci",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "journals:ijics",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -20956,6 +23122,20 @@
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:ijis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
+      "venueId": "journals:ijis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:ijisp",
@@ -20976,16 +23156,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ijmms",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "journals:ijns",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ijns",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:ijon",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:ijon",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:ijprai",
@@ -21024,10 +23225,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:informs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:infsof",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:infsof",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:integration",
@@ -21042,6 +23257,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:iotj",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:ipl",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -21052,6 +23274,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:ipm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "journals:ir",
@@ -21066,10 +23295,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:is",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:isci",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:isci",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "journals:istr",
@@ -21084,10 +23327,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ivc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:iwc",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:iwc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Human-Computer Interaction and Pervasive Computing"
     },
     {
       "venueId": "journals:jacm",
@@ -21096,10 +23353,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jacm",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:jair",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jair",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:jamia",
@@ -21108,10 +23379,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jamia",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:jar",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jar",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:jasis",
@@ -21120,10 +23405,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jasis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:jbi",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jbi",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:jc",
@@ -21144,16 +23443,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jcs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "journals:jcss",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jcss",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:jcst",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jcst",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:jdm",
@@ -21180,6 +23500,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jetc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "journals:jfp",
       "sourceId": "ccf-2026",
       "value": "B",
@@ -21196,6 +23523,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jgo",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:jiis",
@@ -21216,10 +23550,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jmlr",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:jnca",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jnca",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:joc",
@@ -21228,10 +23576,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:joc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "journals:jpdc",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jpdc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "journals:jsa",
@@ -21246,10 +23608,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jsac",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:jsc",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jsc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:jsis",
@@ -21258,10 +23634,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:jsis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:jss",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:jss",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:jsyml",
@@ -21300,16 +23690,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:kais",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:kbs",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:kbs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:lgrs",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:lgrs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:lmcs",
@@ -21336,6 +23747,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ml",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:mms",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -21346,6 +23764,13 @@
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:monet",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:mscs",
@@ -21396,6 +23821,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:neco",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:networks",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -21412,6 +23844,13 @@
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:nn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:npl",
@@ -21444,10 +23883,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:pami",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:pc",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:pc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "journals:pe",
@@ -21462,10 +23915,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:percom",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
+    },
+    {
       "venueId": "journals:pieee",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:pieee",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:ploscb",
@@ -21486,10 +23953,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:pr",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:prl",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:prl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:puc",
@@ -21510,6 +23991,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:re",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:rts",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -21528,10 +24016,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:scp",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:siamcomp",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:siamcomp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:siamdm",
@@ -21546,10 +24048,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:siamis",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:sigpro",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:sigpro",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "journals:sigspatial",
@@ -21582,16 +24098,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:sosym",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:spe",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:spe",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:speech",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:speech",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "journals:spic",
@@ -21606,6 +24143,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:spl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:sqj",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -21618,10 +24162,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:sttt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:stvr",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:stvr",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:taas",
@@ -21630,10 +24188,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:taas",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "journals:tacl",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tacl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:taco",
@@ -21642,16 +24214,44 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:taco",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
+      "venueId": "journals:taes",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:taffco",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:taffco",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:talg",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:talg",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:talip",
@@ -21672,10 +24272,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tase",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:taslp",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:taslp",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:tbd",
@@ -21684,16 +24298,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tbd",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:tc",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "journals:tcad",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tcad",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "journals:tcasI",
@@ -21708,10 +24343,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tcbb",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:tcc",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tcc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "journals:tciaig",
@@ -21720,10 +24369,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tciaig",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:tcom",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tcom",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:tcps",
@@ -21738,6 +24401,13 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tcs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:tcss",
       "sourceId": "ccf-2026",
       "value": "C",
@@ -21750,10 +24420,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tcsv",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:tcyb",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tcyb",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:tdsc",
@@ -21762,10 +24446,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tdsc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
       "venueId": "journals:tec",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tec",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:tecs",
@@ -21786,16 +24484,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tfs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:tgrs",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tgrs",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:thms",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:thms",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
     },
     {
       "venueId": "journals:thri",
@@ -21808,6 +24527,13 @@
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tifs",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "journals:tii",
@@ -21834,10 +24560,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tip",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:tissec",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tissec",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
     },
     {
       "venueId": "journals:tist",
@@ -21852,16 +24592,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tit",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:titb",
       "sourceId": "ccf-2026",
       "value": "C",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:titb",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
       "venueId": "journals:tits",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tits",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:tjs",
@@ -21876,10 +24637,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tkdd",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:tkde",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tkde",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "journals:tmc",
@@ -21888,10 +24663,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tmc",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:tmi",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tmi",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
     },
     {
       "venueId": "journals:tmm",
@@ -21900,10 +24689,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tmm",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:tnn",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tnn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
     },
     {
       "venueId": "journals:tnsm",
@@ -21912,10 +24715,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tnsm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:tochi",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tochi",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
     },
     {
       "venueId": "journals:tocl",
@@ -21924,10 +24741,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tocl",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=8",
+      "area": "Theoretical Computer Science"
+    },
+    {
       "venueId": "journals:tocs",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tocs",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "journals:todaes",
@@ -21942,10 +24773,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tods",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:tog",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tog",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
     },
     {
       "venueId": "journals:tois",
@@ -21954,10 +24799,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tois",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:toit",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:toit",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:tomccap",
@@ -21966,10 +24825,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tomccap",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:toms",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:toms",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=7",
+      "area": "Theoretical Computer Science"
     },
     {
       "venueId": "journals:ton",
@@ -21978,10 +24851,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ton",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=4",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:toplas",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:toplas",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:tors",
@@ -21996,10 +24883,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tos",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
       "venueId": "journals:tosem",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tosem",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:tosn",
@@ -22008,10 +24909,24 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tosn",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:tpds",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tpds",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
     },
     {
       "venueId": "journals:tplp",
@@ -22044,16 +24959,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:trob",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=12",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
       "venueId": "journals:tsc",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tsc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
+    },
+    {
       "venueId": "journals:tse",
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tse",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=9",
+      "area": "System Software and Software Engineering"
     },
     {
       "venueId": "journals:tsmc",
@@ -22074,10 +25010,31 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tvcg",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=14",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
       "venueId": "journals:tvlsi",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:tvlsi",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
+      "venueId": "journals:tvt",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
     },
     {
       "venueId": "journals:twc",
@@ -22086,16 +25043,37 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:twc",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:tweb",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:tweb",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:umuai",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:umuai",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Human-Computer Interaction and Pervasive Computing"
     },
     {
       "venueId": "journals:vc",
@@ -22114,6 +25092,13 @@
       "sourceId": "ccf-2026",
       "value": "A",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "journals:vldb",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "Database and Data Mining"
     },
     {
       "venueId": "journals:vrih",
@@ -22140,16 +25125,156 @@
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:winet",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
       "venueId": "journals:ws",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
     },
     {
+      "venueId": "journals:ws",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=11",
+      "area": "Database and Data Mining"
+    },
+    {
       "venueId": "journals:www",
       "sourceId": "ccf-2026",
       "value": "B",
       "url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/"
+    },
+    {
+      "venueId": "tsinghua:dianzi-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:iedm",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=3",
+      "area": "High Performance Computing"
+    },
+    {
+      "venueId": "tsinghua:jisuanji-fuzhu-sheji-yu-tuxingxue-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
+      "venueId": "tsinghua:jisuanji-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:jisuanji-yanjiu-yu-fazhan",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:mima-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=6",
+      "area": "Network and Information Security"
+    },
+    {
+      "venueId": "tsinghua:qinghua-daxue-xuebao-ziran-kexue",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:ruanjian-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=10",
+      "area": "System Software and Software Engineering"
+    },
+    {
+      "venueId": "tsinghua:science-china",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:tongxin-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=5",
+      "area": "Computer Networks"
+    },
+    {
+      "venueId": "tsinghua:tsinghua-science-and-technology",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:tuxue-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
+      "venueId": "tsinghua:xitong-fangzhen-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:zhineng-xitong-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
+      "venueId": "tsinghua:zhongguo-kexue",
+      "sourceId": "tsinghua-2019",
+      "value": "A",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=16",
+      "area": "Interdisciplinary"
+    },
+    {
+      "venueId": "tsinghua:zhongguo-tuxiang-tuxing-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=15",
+      "area": "Computer Graphics and Multimedia"
+    },
+    {
+      "venueId": "tsinghua:zhongwen-xinxi-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=13",
+      "area": "Artificial Intelligence and Pattern Recognition"
+    },
+    {
+      "venueId": "tsinghua:zidonghua-xuebao",
+      "sourceId": "tsinghua-2019",
+      "value": "B",
+      "url": "https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf#page=17",
+      "area": "Interdisciplinary"
     }
   ]
 }

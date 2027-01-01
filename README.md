@@ -4,16 +4,15 @@ You can search venues at **[wgeng.site/venue-rank](https://wgeng.site/venue-rank
 
 Venue Rank searches computer science conferences and journals and returns independent, source-specific assessments. This repository contains the reusable npm library and a static website for GitHub Pages. The Raycast extension is maintained independently in [raycast/extensions](https://github.com/raycast/extensions/pull/33381), under `extensions/venue-rank`, and consumes the `venue-rank` package. Searches run locally, and metadata ships with the code.
 
-The published library version is 0.1.1. It currently bundles 1,347 venue identities and 1,666 assessments in dataset 2026.11.10. The CCF transcription contributes 679 assessments, and the official ICORE2026 portal contributes 987 records. Both source definitions conservatively report partial identity coverage, so a missing association is displayed as not verified. Metadata provenance and import decisions are retained in data/raw.
+Version 0.1.2 adds [Tsinghua TH-CPL 2019](https://numbda.cs.tsinghua.edu.cn/~yuwj/TH-CPL.pdf). Dataset 2027.01.01 contains 1,372 venue identities and 2,074 assessments. CCF contributes 679 assessments, ICORE2026 contributes 987, and Tsinghua contributes 408 across 407 venues. All three sources use partial identity coverage, so a dash means the association is unverified.
 
-The verification history, including the retrospective privacy review of the published npm archive, is in docs/VALIDATION.md. The website is published at [wgeng.site/venue-rank](https://wgeng.site/venue-rank/). The library is published as [venue-rank@0.1.1](https://www.npmjs.com/package/venue-rank/v/0.1.1), and independent consumers can install it from npm. The website builds with 0.1.1, and the open Raycast PR pins the same version with a registry lockfile.
+The website, permanent records and local MCP preview use the same workspace dataset. Independent consumers need [venue-rank](https://www.npmjs.com/package/venue-rank) 0.1.2 or later for Tsinghua support. The [verification history](docs/VALIDATION.md) records previous releases and privacy reviews.
 
 ## Roadmap
 
-- [ ] extend to more rankings/lists
-      - [ ] Tsinghua
-      - [ ] HKUST
-      
+- [x] The catalog includes Tsinghua TH-CPL 2019.
+- [ ] HKUST needs a verified source and edition.
+
 ## You can run the website locally.
 
 You need Node.js 22.18 or a compatible newer release, npm, and Python 3.10 or newer.
@@ -23,7 +22,9 @@ npm install
 npm run dev
 ```
 
-The development command builds the core library and starts the Vite website. The production command builds static files into apps/web/dist. After building, `npm run preview -w @venue-rank/web` serves the static data routes locally.
+The development command builds the core library and starts the Vite website. To check the Tsinghua list locally, select **Tsinghua · 2019** and search for **IJIS**. The journal shows one B. Its details link to both research areas in the source PDF.
+
+The production command builds static files into apps/web/dist. After building, `npm run preview -w @venue-rank/web` serves the static data routes locally.
 
 ```sh
 npm run build
@@ -88,7 +89,7 @@ The CCF snapshot is pinned to an upstream commit. A future edition should receiv
 
 ## Publication has separate destinations.
 
-The core library is published on npm as venue-rank@0.1.1. Independent consumers install the published package. The static website is ready for GitHub Pages. The website uses https://wgeng.site/venue-rank/, inherited from the existing personal Pages domain. The public development repository is ViGeng/venue-rank. The Pages workflow runs on pushes to main and can also be triggered manually. The Raycast extension was submitted in [raycast/extensions PR #33381](https://github.com/raycast/extensions/pull/33381). No public repository, npm publication, Pages deployment, or Store submission is implied by a successful local build.
+Independent consumers install the published package from npm. The Pages workflow runs on pushes to main and can also be triggered manually. The Raycast extension was submitted in [raycast/extensions PR #33381](https://github.com/raycast/extensions/pull/33381). A local build does not publish to any of these destinations.
 
 The release guide in docs/RELEASING.md describes the sequence and the required publication identities. The metadata guide in docs/DATA.md explains source semantics and how to add another list. The implementation plan is in docs/PLAN.md.
 
@@ -98,7 +99,7 @@ The website uses a minimal search-first layout with the approved unframed vr let
 
 The website supports acronym and full-name search, typo tolerance, venue-type filters, source-specific grade filters, shareable URLs, venue details, reference copying, and links to the original sources. Every assessment retains its edition. Ambiguous acronyms remain multiple candidates.
 
-CSRankings, Tsinghua, and HKUST assessments are not bundled in this edition. The core supports additional lists, including inclusion lists. Missing data is never represented as a lower grade. The NOTICE.md file preserves attribution and third-party terms.
+CSRankings and HKUST assessments are not bundled in this edition. The core supports additional lists, including inclusion lists. Missing data is never represented as a lower grade. The NOTICE.md file preserves attribution and third-party terms.
 
 ## Search engines can read the initial page.
 

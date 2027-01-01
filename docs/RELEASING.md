@@ -19,17 +19,17 @@ The generated npm archive is saved in release. The isolated package test install
 
 The first package, [venue-rank@0.1.0](https://www.npmjs.com/package/venue-rank/v/0.1.0), was published on 2026-11-17. Its code uses the MIT license. An anonymous registry request and installation with a fresh npm cache verified public availability and the archive integrity. Future publication requires the owner's authorization and authentication through the normal npm workflow.
 
-After building and reviewing the generated archive, publish that exact file without rebuilding it. For the current version, the command is:
+After authorization and review, publish the exact archive without rebuilding it. Version 0.1.2 adds Tsinghua TH-CPL metadata. The [third-party notices](../NOTICE.md) describe the source and its licensing limitations. Confirm redistribution terms before publication.
 
 ```sh
-npm publish release/venue-rank-0.1.1.tgz --access public --ignore-scripts
+npm publish release/venue-rank-0.1.2.tgz --access public --ignore-scripts
 ```
 
 Version 0.1.1 adds public repository metadata and explicit package source links. Its published archive was verified against the reviewed local artifact. The normal package prepack script builds the JavaScript and declarations and copies license, attribution, and data files. Publishing the reviewed archive avoids rerunning that script after review. Each published version is immutable. Data changes require a new package version even when the API stays the same. Independent consumers must use a version that is available in the public registry.
 
 ## The website is deployed to GitHub Pages.
 
-The development repository is ViGeng/venue-rank. Its GitHub Pages site inherits the existing wgeng.site domain and is served at https://wgeng.site/venue-rank/. Pages uses GitHub Actions. The Deploy to GitHub Pages workflow can be triggered manually. It runs checks, builds the site, and uploads only apps/web/dist. Its relative asset base works under a project subpath.
+The development repository is ViGeng/venue-rank. Its GitHub Pages site inherits the existing wgeng.site domain and is served at https://wgeng.site/venue-rank/. The Deploy to GitHub Pages workflow runs on pushes to main and can also be triggered manually. It runs checks, builds the site, and uploads only apps/web/dist. Its relative asset base works under a project subpath.
 
 Website visitors receive the built JavaScript and metadata from Pages. The website uses the local workspace library during its build. Publishing an npm package does not change an existing deployment until the website is rebuilt and deployed.
 
